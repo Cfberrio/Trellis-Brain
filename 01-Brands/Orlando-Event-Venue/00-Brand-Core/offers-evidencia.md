@@ -151,6 +151,13 @@ Use: Enter the code during checkout
   - `e1` (source_child): Cerrado: GHL confirmó que todo octubre está bien cobrado. No hay cargos duplicados ni ajustes pendientes. ... En nuestro plan de $97 no hay rebilling, así que GHL no cobra por sub-cuenta: todo se factura junto a nivel agencia.
 - **fact**: GHL billing for OEV is aggregated at the agency level, not per sub-account. Carrier fees are bundled into grouped charges at the agency level, and activity mix/SMS segment counts are calculated based on standard GHL platform rules.
 
+- 2026-12-02T11:52:29.925Z — `clickup:1dfqjx6wgtn` (validation `7da184fb-fc0e-4f82-b3f4-91270bd369b1`)
+  - `e1` (source_body): Each day priced the same as Monday: Base $899 + Cleaning $199 − Discount (DANIEL) $645.50 = $452.50/day.
+  - `e2` (source_child): Daniel Wicker: the remaining $1,131.25 is due two weeks before the reservation, which is Mon Feb 22, 2027 (the first day is Mon Mar 8).
+  - `e3` (source_child): Stripe confirms the link expired Dec 1 at 10:34 AM ET, because our invoice links only last 24 hours. ... For anything due Feb 22, I'll resend it with a fresh link on Feb 15 and again on Feb 21 unless he pays first.
+- **decision**: For multi-day workshops, the 25% base rental discount is applied to each day individually. Remaining balances for multi-day bookings are consolidated into a single invoice due two weeks before the first event date.
+- **rule**: Invoice payment links expire after 24 hours. For future-dated payments, invoices should be resent with fresh links closer to the due date.
+
 ## Provenance
 
 - Source: `clickup_chat_thread` `8cqnrff-2077/80170035503796`
