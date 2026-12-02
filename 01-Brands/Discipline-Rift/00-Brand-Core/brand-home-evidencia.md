@@ -430,6 +430,13 @@ Revenue acumulado | $65,082.45
 - **process**: The Discipline Rift app adoption campaign follows a 4-touch sequence over 12 days (3 emails, 1 SMS) for enrolled families, using GHL tagging (dr_app) to exclude those who have already downloaded the app from subsequent touches.
 - **rule**: Communication rules for app adoption: one action per message, under 120 words, no dollar signs, no artificial urgency, and no invented guarantees.
 
+- 2026-12-02T11:53:30.312Z — `clickup:86e40hqzv` (validation `6db8fdbe-a186-4867-a4e1-08733f8070e6`)
+  - `e1` (source_child): el bot ya manda a la IA una lista corta de todos los equipos + el detalle solo de la escuela o la familia que escribe. Antes mandaba el catálogo entero. Tokens por correo... 39,451 → 10,815 (−73%)
+  - `e2` (source_child): Tokens per email: 39,217 → 11,714 (−70%)... 0 errors, all 3 parents who wrote got a draft.
+  - `e3` (source_child): AI balance alert: live. DR commit 1572802, function ai-health-alert, cron every 15 min (job 2254). It emails info@ when the bots fail
+- **fact**: The Gmail bot retrieval process was optimized to reduce token consumption by ~70% by sending a filtered list of teams and specific school/family details instead of the full catalog.
+- **fact**: An automated AI health alert system (cron job) was implemented to notify info@ of bot failures (e.g., out of credit) within 15 minutes.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`

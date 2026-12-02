@@ -68,6 +68,10 @@ brand_id: "trellis_core"
   - `1600600000026817` (source_child): Suena bien el cambio de enfoque: probar primero si los criterios funcionan antes de seguir agregando funciones.
 - **decision**: The project STOCKS_2B has shifted focus from adding features to scientifically validating the investment criteria and methods to ensure they effectively identify long-term opportunities.
 
+- 2026-12-02T11:52:59.889Z — `clickup:86e3u4tpt` (validation `2c2d8d9b-783f-4242-aa99-4b0e409a42f0`)
+  - `e1` (source_child): H1 en pausa (NOT READY), decisión de Cristian 25/11. Volvemos al producto. ... Decidí: pausar H1 sin descartarlo. NOT READY no es FAIL. ... Hoy rinde más la utilidad del producto.
+- **decision**: The H1 validation engine for the STOCKS_2B project is paused (NOT READY) to prioritize product utility and development of the research platform.
+
 ## Provenance
 
 - Source: `clickup` `86e3u4tpt`
