@@ -19,6 +19,11 @@ brand_id: "st_joseph"
   - `e1` (source_child): No more excused / unexcused. Remove it. We count numbers: OCIA classes scheduled this year vs. total classes attended. Weekday formation modules count toward the total, and that's how people make up a missed OCIA class. If someone says they were there or asks to be marked present, mark them present. These are adults; we trust them.
 - **rule**: OCIA attendance is tracked as a ratio of scheduled classes vs. total classes attended. Weekday formation modules count toward the total and serve as a makeup for missed Sunday OCIA sessions. Adults are trusted: if a participant claims they were present, they are marked present without requiring 'excused' status.
 
+- 2026-12-02T11:59:24.933Z — `clickup:86e3z12vb` (validation `9c68593a-04cc-4f47-94f3-098d660cff3b`)
+  - `e1` (source_child): No more excused / unexcused. Remove it. We count numbers: OCIA classes scheduled this year vs. total classes attended. Weekday formation modules count toward the total, and that's how people make up a missed OCIA class. If someone says they were there or asks to be marked present, mark them present.
+  - `e2` (source_child): The absences the leaders reported are recorded, and the cases that need a staff owner have a note on their profile
+- **process**: Attendance reconciliation is performed by verifying claims against email and leader reports, ensuring manual sign-ins are captured, and updating the dashboard. Absences are recorded for informational purposes but do not require formal approval or 'excused' status.
+
 ## Provenance
 
 - Source: `clickup` `86e3z12vb`
