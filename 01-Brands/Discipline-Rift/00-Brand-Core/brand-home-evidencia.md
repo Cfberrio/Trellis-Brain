@@ -437,6 +437,12 @@ Revenue acumulado | $65,082.45
 - **fact**: The Gmail bot retrieval process was optimized to reduce token consumption by ~70% by sending a filtered list of teams and specific school/family details instead of the full catalog.
 - **fact**: An automated AI health alert system (cron job) was implemented to notify info@ of bot failures (e.g., out of credit) within 15 minutes.
 
+- 2026-12-03T15:59:00.441Z — `clickup:86e40p8xr` (validation `d776a3af-1b7d-451f-8f33-4eb8d4f27a7c`)
+  - `e1` (source_child): Decision on medical conditions: take them off the roster that gets emailed to schools, the same as you did on /r/ on 11/17. Coaches see everything in the app dashboard now.
+  - `e2` (source_child): OEV: la función del depósito solo acepta como URL de regreso orlandoeventvenue.org, www, el .lovable.app del proyecto, sus previews y localhost. Cualquier otra URL se cambia por orlandoeventvenue.org.
+- **process**: Medical conditions are removed from the roster emailed to schools to protect privacy, while remaining visible to coaches in the app dashboard.
+- **rule**: Stripe checkout redirects are restricted to authorized domains (e.g., orlandoeventvenue.org, cheesetoshare.us) to prevent malicious redirect attacks.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`

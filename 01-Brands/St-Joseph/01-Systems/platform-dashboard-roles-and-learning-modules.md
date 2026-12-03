@@ -53,6 +53,15 @@ brand_id: "st_joseph"
 - **rule**: Leaders have messaging capabilities within the dashboard to communicate with their group members via WhatsApp or email.
 - **rule**: Session content (PowerPoint or other materials) for formation nights can be uploaded by catechists, leaders, or admins, and is accessible to all leaders for their respective sessions.
 
+- 2026-12-03T15:57:36.218Z — `clickup:1dfqjx6wrg9` (validation `3353de76-b781-4fb0-9d0e-fac8f23c2060`)
+  - `e1` (source_body): Use the St. Joseph directory as the source of truth for names and emails. ... If you can't answer something without me, don't guess. Put the question in the Open Questions doc for St. Joseph, not in this task's comments, and leave the draft with a clear [LUIS: …] placeholder.
+- **process**: The St. Joseph directory is the source of truth for candidate names and emails when drafting follow-up communications.
+- **process**: Unanswered emails requiring attention are drafted by staff for review; if a response requires specific authority, it is flagged with a [LUIS: ...] placeholder for the coordinator.
+
+- 2026-12-03T15:58:44.607Z — `clickup:1dfqjx6vxz2` (validation `f04f7a42-511b-4446-bb2b-503b80ea18e4`)
+  - `e1` (source_child): I also rechecked attendance this morning and nobody who's coming is without a group. 104 people in 10 groups, none over 15.
+- **fact**: As of December 1, 2026, the OCIA program has 104 participants organized into 10 groups, with no group exceeding 15 members. All groups have assigned leaders, and all leaders have active platform access.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`
