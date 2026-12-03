@@ -443,6 +443,10 @@ Revenue acumulado | $65,082.45
 - **process**: Medical conditions are removed from the roster emailed to schools to protect privacy, while remaining visible to coaches in the app dashboard.
 - **rule**: Stripe checkout redirects are restricted to authorized domains (e.g., orlandoeventvenue.org, cheesetoshare.us) to prevent malicious redirect attacks.
 
+- 2026-12-03T16:01:39.862Z — `clickup_chat_thread:8cqnrff-9037/80170059233625` (validation `792205ae-cc78-4887-bb43-71e8bcc8d0ae`)
+  - `e1` (source_body): Players per head coach: Winter 2026 (current season) ... Total | 448 | 36
+- **fact**: As of Winter 2026, Discipline Rift has 448 active enrollments across 36 teams, with volleyball serving as the primary sport.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`

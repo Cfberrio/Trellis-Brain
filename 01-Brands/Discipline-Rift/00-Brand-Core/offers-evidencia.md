@@ -81,6 +81,10 @@ brand_id: "discipline_rift"
   - `e1` (source_child): Apple Pay: already enabled and tested. No code needed. What's happening: Apple Pay is enabled in our Default Stripe payment configuration. DR uses hosted Stripe Checkout, which Stripe documents as supporting Apple Pay with no domain setup.
 - **fact**: Discipline Rift's existing Stripe Checkout integration supports Apple Pay by default, requiring no additional code or domain configuration.
 
+- 2026-12-03T16:01:02.423Z — `clickup_chat_thread:8cqnrff-9037/80170059235916` (validation `840d2e1f-9ffa-4ead-b7e0-7789dc502600`)
+  - `e1` (source_body): Each message has a "Register" link (disciplinerift.com/register?schoolId=76) and the team details: 2nd–3rd: Tuesdays, 3:30–4:30 PM, Jan 12 – Feb 23; 4th–5th: Wednesdays, 3:30–4:30 PM, Jan 13 – Feb 24; $149 per season
+- **fact**: The current season price for the Orangewood program is $149, communicated via GHL email and SMS to parents.
+
 ## Provenance
 
 - Source: `clickup` `86e3fen3x`
