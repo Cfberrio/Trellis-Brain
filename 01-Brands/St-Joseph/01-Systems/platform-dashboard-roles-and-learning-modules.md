@@ -62,6 +62,10 @@ brand_id: "st_joseph"
   - `e1` (source_child): I also rechecked attendance this morning and nobody who's coming is without a group. 104 people in 10 groups, none over 15.
 - **fact**: As of December 1, 2026, the OCIA program has 104 participants organized into 10 groups, with no group exceeding 15 members. All groups have assigned leaders, and all leaders have active platform access.
 
+- 2026-12-04T21:33:26.743Z — `clickup:1dfqjx6vxz2` (validation `929cd5ab-ddf0-43ca-bcf3-8244ca6fa11c`)
+  - `e1` (source_child): I also rechecked attendance this morning and nobody who's coming is without a group. 104 people in 10 groups, none over 15.
+- **fact**: As of December 1, 2026, the OCIA program has 104 participants organized into 10 groups, with no group exceeding 15 members. All groups have assigned leaders, and all leaders have active platform access.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`

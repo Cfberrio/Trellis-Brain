@@ -293,6 +293,12 @@ brand_id: "discipline_rift"
 - **process**: Discipline Rift supports shared account access for two parents. Parents can invite a second parent to their account, allowing both to receive practice reminders, coach messages, and updates without duplicating the child's profile or requiring additional payments.
 - **fact**: The second-parent access feature is available via the web portal and the Discipline Rift app (v1.0.1+ on iOS, and the Android build released Nov 20, 2026).
 
+- 2026-12-04T21:32:23.849Z — `clickup:1dfqjx6wt0u` (validation `444e6e58-c698-4299-ae42-6b6f3e970877`)
+  - `e1` (source_child): The DR App page is live. Link: https://disciplinerift.com/dr-app. How to find it: 'DR App' in the top menu and in the footer. Parents who are logged in also get a 'Help with the app' link on their Home screen.
+  - `e2` (source_child): Every parent email now has a 'Get the DR App' box. The box sits at the bottom of each email. Parents who already have the app don't see the box. Each night, our system checks who has the app and turns the box off for those parents automatically.
+- **process**: The DR App resource page (disciplinerift.com/dr-app) is the central hub for parent app support, including download links, FAQ, and second-parent walkthroughs. It is linked from the website nav, footer, and parent Home.
+- **process**: Automated parent emails (receipts, reminders, absence, unread messages) now include a 'Get the DR App' block. Parents already tagged as having the app are automatically excluded from seeing this block.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3m7j`

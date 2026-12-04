@@ -463,6 +463,14 @@ Revenue acumulado | $65,082.45
 - **process**: Discipline Rift optimized GHL costs by replacing premium Inbound Webhook triggers with free Contact Tag triggers for automated emails (Weekly Practice, New Messages), and by shortening SMS templates to 160 characters to avoid multi-segment billing.
 - **fact**: The GHL wallet auto-recharge threshold was increased from $10 to $50 to reduce the frequency of billing transactions.
 
+- 2026-12-04T21:34:19.074Z — `clickup:86e40p8xr` (validation `1b639a10-fd44-4c07-90f6-09131057a672`)
+  - `e1` (source_child): Decision on medical conditions: take them off the roster that gets emailed to schools, the same as you did on /r/ on 11/17. Coaches see everything in the app dashboard now.
+  - `e2` (source_child): el roster por email (PDF + Excel) ya no lleva condición médica... En la app del coach la condición médica se sigue viendo
+  - `e3` (source_child): create-checkout-session armaba el link de "pago exitoso" con cualquier URL que mandara el navegador... Ahora solo se aceptan cheesetoshare.us, www y las previews de Lovable de este proyecto.
+  - `e4` (source_child): OEV: la función del depósito solo acepta como URL de regreso orlandoeventvenue.org, www, el .lovable.app del proyecto, sus previews y localhost.
+- **process**: Medical conditions are removed from the roster emailed to schools; this information remains visible to coaches only via the app dashboard.
+- **rule**: Stripe checkout redirects are restricted to authorized domains (e.g., project-specific domains and previews) to prevent malicious redirects.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`

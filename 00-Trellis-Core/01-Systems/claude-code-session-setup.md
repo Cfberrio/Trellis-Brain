@@ -43,6 +43,12 @@ brand_id: "trellis_core"
 - **rule**: To optimize token usage, sessions should be kept short (new session per task), limited to two concurrent sessions, and use transfer notes instead of long conversation histories.
 - **fact**: Codex project budget limit is set to 450 USD to prevent service interruption.
 
+- 2026-12-04T21:32:50.715Z — `clickup:1dfqjx6v2y9` (validation `ff403631-1961-4015-90fe-239e3babdff4`)
+  - `e1` (source_body): Quité Notion y Lovable repetidos, que pedían login en cada sesión, desinstalé los plugins Figma y Lovable y saqué el hook viejo de Headroom.
+  - `e2` (source_body): Lo subí a 450, que es lo gastado más todo el saldo (369.57 dólares, de los que 119.57 vencen el 11 dic y 250 el 18 dic).
+- **process**: Claude Code session setup requires specific hooks, MCPs, and environment variables. Headroom is disabled due to compatibility issues. Composio is an MCP. St. Joseph is a project requiring rules and hooks. Notion, Lovable, and Figma plugins have been removed to optimize token usage.
+- **fact**: Codex project budget limit is managed to prevent service interruption; the current limit is 450 USD to accommodate active usage and credit expiration.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6v2y9`

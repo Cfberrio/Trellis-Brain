@@ -157,6 +157,11 @@ We help corporate teams and local hosts run smooth, professional events via a fl
   - `e3` (source_child): Weekly Practice + New Messages (parent and coach) no longer use the premium Inbound Webhook. Live on the Contact Tag trigger since 9:46 AM ET.
 - **process**: OEV optimized GHL costs by raising wallet auto-recharge to $50, shortening SMS templates to 1 segment, and migrating premium Inbound Webhook workflows to a free Contact Tag trigger.
 
+- 2026-12-04T21:33:49.007Z — `clickup:86e3zwmg5` (validation `10480acf-6efc-40aa-9e0d-8eb38de97b72`)
+  - `e1` (source_body): Event Page carries the details. Messages no longer include the door code, Wi-Fi, entry steps or rules. Every message points to orlandoeventvenue.org/accesscode and shows the reservation number. No "deposit." The copy says "first 50%" and "final 50%."
+- **process**: OEV communication strategy centralizes access information (door codes, Wi-Fi, entry rules) on the website (orlandoeventvenue.org/accesscode) rather than including them in automated messages. Messages now reference the reservation number and the access link.
+- **process**: Financial terminology for bookings has shifted from 'deposit' to 'first 50%' and 'final 50%' to improve clarity.
+
 ## Provenance
 
 - Source: `clickup` `86e3gv11u`
