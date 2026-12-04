@@ -20,6 +20,10 @@ brand_id: "st_joseph"
   - `e1` (source_child): Don't change the OCIA link on the parish website yet. We're still waiting on parish approval to move forward. I'll let you know when it's approved.
 - **rule**: The integration of the OCIA registration link on the parish website is paused pending formal parish approval.
 
+- 2026-12-04T11:36:13.628Z — `clickup:86e40b6ap` (validation `01d116a2-3704-407a-9aac-0ac13d6fd7ac`)
+  - `e1` (source_child): Don't change the OCIA link on the parish website yet. We're still waiting on parish approval to move forward. I'll let you know when it's approved.
+- **rule**: The integration of the OCIA registration link on the parish website remains paused pending formal parish approval.
+
 ## Provenance
 
 - Source: `clickup` `86e40b6ap`
