@@ -21,6 +21,12 @@ brand_id: "trellis_core"
   - `e5` (source_child): all 4 SMS were 2 segments (212–265 chars) = 8 segments per lead. Rewritten to 1 segment each, plain ASCII
   - `e6` (source_child): A4 done: auto-recharge raised from $10 to $50 (Agency Settings > Billing > Wallet & Recharge).
 
+- 2026-12-04T11:41:43.971Z — `clickup:86e409jk6#brand=trellis_core` (validation `7f9d8f0f-2229-4e13-b8cc-f7f086d80fe8`)
+  - `e1` (source_child): What worked: the app's automatic emails no longer pay the extra 1 cent fee. That fee went from $40.76 in October to about $3 a month now.
+  - `e2` (source_child): November GHL bill was $44.36, down from $79.91 in October. Savings about $35 a month. We did not reach the ~$30 target; December should land around $35.
+- **fact**: GHL wallet optimization (moving email workflows from Inbound Webhook to Contact Tag triggers) successfully reduced premium execution costs from ~$40/mo to ~$3/mo.
+- **fact**: Total GHL wallet spend dropped from ~$80/mo in October to ~$44/mo in November, with an expected steady state of ~$30-35/mo.
+
 ## Provenance
 
 - Source: `clickup` `86e409jk6#brand=trellis_core`

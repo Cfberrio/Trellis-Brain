@@ -151,6 +151,12 @@ We help corporate teams and local hosts run smooth, professional events via a fl
 - **fact**: Staff cannot be paid for a booking unless they have formally accepted the assignment in the system.
 - **fact**: The iPhone booking form UI (Start/End Time inputs) has been corrected to ensure proper width and alignment within the booking card.
 
+- 2026-12-04T11:41:19.923Z — `clickup:86e409jk6#brand=orlando_event_venue` (validation `e7c75e2a-f1c1-4279-a395-de567bf86c19`)
+  - `e1` (source_body): Raise auto-recharge from $10 to $50 (Agency Settings > Billing > Wallet). Same spend, 2 receipts a month instead of 8. Approved by Luis.
+  - `e2` (source_child): OEV "Popup – SMS only (A)": all 4 SMS were 2 segments (212–265 chars) = 8 segments per lead. Rewritten to 1 segment each, plain ASCII, workflow saved and still published
+  - `e3` (source_child): Weekly Practice + New Messages (parent and coach) no longer use the premium Inbound Webhook. Live on the Contact Tag trigger since 9:46 AM ET.
+- **process**: OEV optimized GHL costs by raising wallet auto-recharge to $50, shortening SMS templates to 1 segment, and migrating premium Inbound Webhook workflows to a free Contact Tag trigger.
+
 ## Provenance
 
 - Source: `clickup` `86e3gv11u`
