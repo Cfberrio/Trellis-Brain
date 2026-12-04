@@ -16,6 +16,10 @@ brand_id: "discipline_rift"
   - `e1` (source_child): Listo: el documento de comunicaciones está creado en el espacio DR. Link: Comunicaciones de Discipline Rift
   - `e2` (source_child): Aprobado: los títulos semanales llevan el nombre del niño. Cambia el asunto del correo y el push sale igual.
 
+- 2026-12-04T11:36:40.001Z — `clickup:86e3wx63b` (validation `c4d4d003-3eb7-4387-af08-8e23bfc613ea`)
+  - `e1` (source_child): Aprobado: los títulos semanales llevan el nombre del niño. Cambia el asunto del correo y el push sale igual.
+- **fact**: Weekly practice reminder push notifications and email subjects now include the child's name to increase engagement.
+
 ## Provenance
 
 - Source: `clickup` `86e3wx63b`

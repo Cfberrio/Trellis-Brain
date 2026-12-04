@@ -287,6 +287,12 @@ brand_id: "discipline_rift"
   - `e1` (source_body): Our flag football curriculum is built for ages 7 to 11. For a kindergartner, that pace and structure is a lot to keep up with. We think the kindest choice for Finn, and for the team, is to take him off the Windermere roster for now.
 - **fact**: Discipline Rift maintains the right to remove students who disrupt the learning environment or safety of others, particularly when the program's pace and structure (designed for ages 7-11) are not a fit for the child's current developmental stage.
 
+- 2026-12-04T11:37:21.366Z — `clickup:86e409xrz` (validation `82fd382a-634e-4f80-a446-7f2d97ebaedc`)
+  - `e1` (source_body): Each parent signs in with their own account, the child isn't duplicated, payments aren't touched, and both share one chat with the coach, which shows who wrote each message.
+  - `e2` (source_child): since v2 (Nov 12), the Discipline Rift Android app went live in Google Play (Nov 20), and that build includes Family access.
+- **process**: Discipline Rift supports shared account access for two parents. Parents can invite a second parent to their account, allowing both to receive practice reminders, coach messages, and updates without duplicating the child's profile or requiring additional payments.
+- **fact**: The second-parent access feature is available via the web portal and the Discipline Rift app (v1.0.1+ on iOS, and the Android build released Nov 20, 2026).
+
 ## Provenance
 
 - Source: `clickup` `86e3g3m7j`

@@ -143,6 +143,14 @@ We help corporate teams and local hosts run smooth, professional events via a fl
 - **process**: OEV communication strategy centralizes all access information (door codes, Wi-Fi, entry rules) on the website (orlandoeventvenue.org/accesscode). Automated messages now reference the reservation number and this access link instead of including sensitive details directly.
 - **process**: Financial terminology for bookings has been standardized to 'first 50%' and 'final 50%' to replace the term 'deposit' and improve clarity.
 
+- 2026-12-04T11:38:22.802Z — `clickup:1dfqjx6vh17` (validation `65648e9c-89f6-4f94-90b5-571f096c76d3`)
+  - `e1` (source_child): Every booking needs its staff to accept before Pre-Event Ready, and nobody can be paid without accepting. The iPhone time boxes are fixed too.
+  - `e2` (source_child): Done: all three items closed in production (11/24). ... 6 past pay lines: acceptance recorded by the office on all 6 ... They are payable now
+  - `e3` (source_child): iPhone / end-to-end booking: checked and closed.
+- **fact**: A booking status can only move to 'Pre-Event Ready' after the assigned staff member has accepted the assignment. This gate is enforced on the server for all booking paths, including external bookings.
+- **fact**: Staff cannot be paid for a booking unless they have formally accepted the assignment in the system.
+- **fact**: The iPhone booking form UI (Start/End Time inputs) has been corrected to ensure proper width and alignment within the booking card.
+
 ## Provenance
 
 - Source: `clickup` `86e3gv11u`

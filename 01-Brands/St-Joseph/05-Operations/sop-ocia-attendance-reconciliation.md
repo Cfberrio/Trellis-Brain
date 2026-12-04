@@ -24,6 +24,12 @@ brand_id: "st_joseph"
   - `e2` (source_child): The absences the leaders reported are recorded, and the cases that need a staff owner have a note on their profile
 - **process**: Attendance reconciliation is performed by verifying claims against email and leader reports, ensuring manual sign-ins are captured, and updating the dashboard. Absences are recorded for informational purposes but do not require formal approval or 'excused' status.
 
+- 2026-12-04T11:40:22.857Z — `clickup:86e3z12vb` (validation `c2e04634-f99d-48b4-82aa-bb0c19571542`)
+  - `e1` (source_child): No more excused / unexcused. Remove it. We count numbers: OCIA classes scheduled this year vs. total classes attended. Weekday formation modules count toward the total, and that's how people make up a missed OCIA class. If someone says they were there or asks to be marked present, mark them present.
+  - `e2` (source_child): new rule: questions for me no longer go in task comments, dashboards or other docs. Each business has one questions doc: Open Questions — St. Joseph. Before you add a question, check that it isn't already answered.
+- **rule**: OCIA attendance is tracked as a ratio of scheduled classes vs. total classes attended. Weekday formation modules count toward the total and serve as a makeup for missed Sunday OCIA sessions. The 'excused' / 'unexcused' status is removed; if a participant claims they were present, they are marked present.
+- **process**: Staff questions for the coordinator must be placed in the 'Open Questions — St. Joseph' document rather than in task comments or dashboards. Questions that are already settled or drafted by AI should not be added.
+
 ## Provenance
 
 - Source: `clickup` `86e3z12vb`

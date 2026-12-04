@@ -447,6 +447,22 @@ Revenue acumulado | $65,082.45
   - `e1` (source_body): Players per head coach: Winter 2026 (current season) ... Total | 448 | 36
 - **fact**: As of Winter 2026, Discipline Rift has 448 active enrollments across 36 teams, with volleyball serving as the primary sport.
 
+- 2026-12-04T11:38:47.537Z — `clickup:86e409aug` (validation `beb46dd5-2059-4d5c-bca5-6fd91d6b6952`)
+  - `e1` (source_child): The DR app is on Google Play under an organization account (TORRES RIVERO LLC) since Nov 17, and it has been public since Nov 20.
+  - `e2` (source_child): Keep the 7-day season email (option a).
+  - `e3` (source_child): Ausencia: solo correo. No hace falta push.
+- **fact**: The Discipline Rift app is live on Google Play under the organization account 'TORRES RIVERO LLC' as of November 20, 2026.
+- **process**: The season email cadence is set to 15 days and 1 day before the season start; the 7-day email is retained as a standard communication.
+- **fact**: Absence notifications are handled via email only; push notifications are not required for this process.
+
+- 2026-12-04T11:40:48.830Z — `clickup:86e409jk6#brand=discipline_rift` (validation `5ef5667b-7a34-4e5b-8305-c27db3819b9d`)
+  - `e1` (source_body): Raise auto-recharge from $10 to $50 (Agency Settings > Billing > Wallet). Same spend, 2 receipts a month instead of 8.
+  - `e2` (source_child): Weekly Practice + New Messages (parent and coach) no longer use the premium Inbound Webhook. Live on the Contact Tag trigger since 9:46 AM ET.
+  - `e3` (source_child): New rules: 160 characters max, including greetings, no emojis or special characters.
+  - `e4` (source_child): the GHL bill should drop from ~$80/mo in October to ~$30/mo from December.
+- **process**: Discipline Rift optimized GHL costs by replacing premium Inbound Webhook triggers with free Contact Tag triggers for automated emails (Weekly Practice, New Messages), and by shortening SMS templates to 160 characters to avoid multi-segment billing.
+- **fact**: The GHL wallet auto-recharge threshold was increased from $10 to $50 to reduce the frequency of billing transactions.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`
