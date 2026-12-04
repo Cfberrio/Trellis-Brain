@@ -158,6 +158,12 @@ Use: Enter the code during checkout
 - **decision**: For multi-day workshops, the 25% base rental discount is applied to each day individually. Remaining balances for multi-day bookings are consolidated into a single invoice due two weeks before the first event date.
 - **rule**: Invoice payment links expire after 24 hours. For future-dated payments, invoices should be resent with fresh links closer to the due date.
 
+- 2026-12-04T21:37:10.148Z — `clickup:1dfqjx6x0vx` (validation `6bb2db83-f8e5-4947-84b7-cefd2a099076`)
+  - `e1` (source_child): the permanent pay link is approved... Build it before Jan 2 so the Daniela auto-send goes out with a link that doesn't expire.
+  - `e2` (source_child): The email's "Pay Now" button goes to orlandoeventvenue.org/pay/INV-xxxx. That link doesn't expire: every click opens a fresh Stripe checkout
+  - `e3` (source_child): New subtask for ACH on leases: OEV leases: let payers choose card or ACH. We're onboarding a new lease payer who wants to pay by ACH. Build it into the permanent pay pages
+- **process**: Recurring lease invoices are sent automatically on the 2nd of each month. Payment links for these invoices are configured to be permanent and non-expiring, allowing the payer to use the same link for subsequent payments.
+
 ## Provenance
 
 - Source: `clickup_chat_thread` `8cqnrff-2077/80170035503796`

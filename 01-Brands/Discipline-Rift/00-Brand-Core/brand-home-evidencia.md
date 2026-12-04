@@ -471,6 +471,14 @@ Revenue acumulado | $65,082.45
 - **process**: Medical conditions are removed from the roster emailed to schools; this information remains visible to coaches only via the app dashboard.
 - **rule**: Stripe checkout redirects are restricted to authorized domains (e.g., project-specific domains and previews) to prevent malicious redirects.
 
+- 2026-12-04T21:34:41.740Z — `clickup:86e40hqzv` (validation `6c3076e8-c2aa-4455-b130-5018981e2a0f`)
+  - `e1` (source_child): el bot ya manda a la IA una lista corta de todos los equipos + el detalle solo de la escuela o la familia que escribe. Antes mandaba el catálogo entero. Tokens por correo... 39,451 → 10,815 (−73%)
+  - `e2` (source_child): AI balance alert: live. DR commit 1572802, function ai-health-alert, cron every 15 min (job 2254). It emails info@ when the bots fail
+  - `e3` (source_child): OEV: fixed and live. Commit 6f5cc67. There were 2 lookups, not 1: the Gmail bot and the SMS bot. Both now do an exact match.
+  - `e4` (source_child): Approved. Good catch on the 3 outages.
+- **fact**: The Gmail bot retrieval process was optimized to reduce token consumption by ~70% by sending a filtered list of teams and specific school/family details instead of the entire catalog.
+- **fact**: An automated AI health alert system was implemented to monitor bot failures (e.g., out of credit) and notify the team within 15 minutes.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`

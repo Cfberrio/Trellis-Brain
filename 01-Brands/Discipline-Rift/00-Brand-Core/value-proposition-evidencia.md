@@ -34,6 +34,12 @@ brand_id: "discipline_rift"
   - `e1` (source_child): My recommendation: give every family a private "calendar link" that updates itself... The parent's calendar comes back to our website every few hours and picks up the latest version. Nobody has to resend anything, and nothing gets duplicated.
 - **decision**: Discipline Rift will implement a private, subscribable calendar feed (ICS) for parents to sync season schedules. This allows parents to add all practices to their personal calendars in one click, with automatic updates for cancellations, make-ups, or schedule changes.
 
+- 2026-12-04T21:36:14.918Z — `clickup:1dfqjx6w4uv` (validation `3b74d680-4907-45b4-ac3e-463354537ece`)
+  - `e1` (source_child): Luma uses an invite, not a feed, and that's the only way to get the real duplicate block and real deletion you want. I recommend we switch to invites (one per child per season)
+  - `e2` (source_child): That confirms invites are the right way, not the feed.
+  - `e3` (source_child): any edit we make to a team's scheduled practices (cancel, move, add a make-up) will show up automatically in every parent's calendar through the invite connection.
+- **decision**: Discipline Rift will implement calendar invites (organized by DR) for parents to sync season schedules, replacing the previously planned subscribable ICS feed. This approach enables real-time event updates, automatic deletion of cancelled practices/seasons, and prevents duplicate event creation.
+
 ## Provenance
 
 - Source: `clickup_doc_page` `8cqnrff-16057/8cqnrff-18597`

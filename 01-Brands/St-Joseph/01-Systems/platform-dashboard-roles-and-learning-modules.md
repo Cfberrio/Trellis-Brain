@@ -66,6 +66,10 @@ brand_id: "st_joseph"
   - `e1` (source_child): I also rechecked attendance this morning and nobody who's coming is without a group. 104 people in 10 groups, none over 15.
 - **fact**: As of December 1, 2026, the OCIA program has 104 participants organized into 10 groups, with no group exceeding 15 members. All groups have assigned leaders, and all leaders have active platform access.
 
+- 2026-12-04T21:35:54.277Z — `clickup:1dfqjx6x6zf` (validation `ed39f644-dd99-473d-b981-27059b59c2d7`)
+  - `e1` (source_child): If the staff approve the platform, I recommend sending the class reminders from the app, so the communication behind section E is on record and we can measure it class by class.
+- **process**: Communication with seekers regarding class reminders is managed via the platform to ensure records are maintained and measurable.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`

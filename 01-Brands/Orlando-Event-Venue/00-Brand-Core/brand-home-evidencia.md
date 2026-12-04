@@ -162,6 +162,14 @@ We help corporate teams and local hosts run smooth, professional events via a fl
 - **process**: OEV communication strategy centralizes access information (door codes, Wi-Fi, entry rules) on the website (orlandoeventvenue.org/accesscode) rather than including them in automated messages. Messages now reference the reservation number and the access link.
 - **process**: Financial terminology for bookings has shifted from 'deposit' to 'first 50%' and 'final 50%' to improve clarity.
 
+- 2026-12-04T21:38:11.012Z — `clickup:86e40ach2` (validation `a5b49467-02ec-4c00-bac3-ae27ebda610d`)
+  - `e1` (source_child): Done: 24-hour bookings now run 12:01 AM – 11:59 PM everywhere.
+  - `e2` (source_child): Window = from 1h before the end to 6h after the end.
+  - `e3` (source_child): DW4ZJ7: approved, keep the $40.98. The 10% is non-refundable. Audit every place our cancellation/refund policy appears and confirm it says 10% non-refundable
+- **fact**: The daily booking window for OEV is 12:01 AM – 11:59 PM.
+- **fact**: The guest report submission window is from 1 hour before the reservation ends to 6 hours after the reservation ends.
+- **fact**: The OEV cancellation policy is 10% non-refundable, and this must be clearly stated across all guest-facing touchpoints (booking site, checkout, terms, emails, SMS, invoices, contracts, Stripe receipts, and office scripts).
+
 ## Provenance
 
 - Source: `clickup` `86e3gv11u`
