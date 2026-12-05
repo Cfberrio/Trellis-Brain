@@ -1,0 +1,23 @@
+---
+brain_note_id: "note:f452aebc-b80c-42d1-9647-c88e1bf94245"
+canonical_key: "a2p-10dlc-compliance-requirements"
+brand_id: "cheese_to_share"
+---
+# A2P 10DLC Compliance Requirements
+
+## Canonical Statement
+
+- **rule**: A2P 10DLC compliance requires: 1) Live Privacy Policy and Terms pages; 2) SMS consent checkboxes must be optional, unchecked by default, and not triggered by 'Accept all' buttons; 3) SMS consent must be present on all phone-collection forms (contact, catering/booking); 4) Website phone numbers must match the registered sending number; 5) Consent copy must match the submission package word-for-word.
+
+## Evidence Log
+
+- 2026-12-05T21:22:29.999Z — `clickup:86e3xz51y`
+  - `e1` (source_child): Site: all 6 blockers fixed and live... Two separate SMS checkboxes (booking / offers), unchecked by default and optional, on /contact and /catering/order... /privacy has an SMS section; /sms-terms is live; footer links to both... Consent copy matches the submission package word for word
+
+## Provenance
+
+- Source: `clickup` `86e3xz51y`
+- Source hash: `80ac160297664de087807384b12a160de66c823289058fd36aafe21f57bd14e1`
+- Observed at: 2026-12-05T21:22:29.999Z
+- Agent run: `7c87b132-fb79-461a-bb80-c5fe33560f18`
+- Validation run: `ebc02231-015f-41bb-88ee-634907b98697`

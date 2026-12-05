@@ -303,6 +303,10 @@ brand_id: "discipline_rift"
   - `e1` (source_body): Cristian launched the second parent feature... it's in production... Each parent signs in with their own account, the child isn't duplicated, payments aren't touched, and both share one chat with the coach, which shows who wrote each message.
 - **process**: Discipline Rift supports shared account access for two parents. Both parents can sign in with their own accounts to view the same child, receive practice reminders, and share a single chat thread with the coach.
 
+- 2026-12-05T21:20:54.554Z — `clickup:1dfqjx6y5r3` (validation `b3a1f782-c44b-4e79-a4a6-d4438b4f88c3`)
+  - `e1` (source_child): At 11:36 AM she started /register with her new email. The code reached her and she verified it. That created a second, empty login for the gmail. When she submitted, the system tried to create a new parent with her same phone. The parent table allows only one parent per phone → the save failed
+- **fact**: Parents with existing accounts who attempt to register with a new email address but the same phone number encounter a registration failure because the system enforces a one-parent-per-phone rule, causing a duplicate account creation error.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3m7j`

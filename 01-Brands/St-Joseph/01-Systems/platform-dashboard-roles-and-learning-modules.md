@@ -74,6 +74,10 @@ brand_id: "st_joseph"
   - `e1` (source_child): 30 unbaptized are attending and would enter on Dec 20, 26 if we take out the marriage cases (the Gutierrez couple, Stephen Davis and Robbie Phillips). On sponsor forms only Carina's is complete, Thomas Taylor's came in without the pastor's signature and seal, and Robbie, Lynn and Khiem have a sponsor but no form yet. The other 25 have nothing
 - **fact**: As of December 4, 2026, there are 30 unbaptized OCIA participants attending and eligible for the Rite of Entrance on Dec 20, 2026 (26 when excluding marriage special cases). Sponsor form completion is low (1 complete, 1 incomplete, 3 with sponsor but no form, 25 with nothing).
 
+- 2026-12-05T21:21:27.979Z — `clickup:1dfqjx6y5c7` (validation `6ece876d-dec0-48a3-aa31-9a88f4b92f50`)
+  - `e1` (source_child): the FOLLOW UP drafts are done... In the attendance for Mary, Eva has 7 unexcused and four people are at the limit of 3. Jim Cook needs his annulment checked with Giselle at the Diocese. Amy's draft is still waiting and the sponsor forms are due the 14th.
+- **fact**: As of December 4, 2026, OCIA attendance records show specific issues: some participants have reached absence limits, others require annulment verification, and there are requests for online catechism. Sponsor form completion remains low, with only one form fully complete.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`
