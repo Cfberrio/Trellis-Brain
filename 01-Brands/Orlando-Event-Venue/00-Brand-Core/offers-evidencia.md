@@ -174,6 +174,16 @@ Use: Enter the code during checkout
   - `e2` (source_child): The link never expires. It accepts one payment, then closes itself. ... When they pay, OEV Admin marks the invoice paid by itself.
 - **process**: OEV invoices should use non-expiring payment links (e.g., via Stripe Payment Links) to prevent payment failures caused by 24-hour link expiration. When a payment is made, the system automatically marks the invoice as paid.
 
+- 2026-12-05T04:31:09.322Z — `clickup:1dfqjx6y5d8` (validation `3a678af7-c9be-4a73-9a2a-beac12662158`)
+  - `e1` (source_body): When a client selects the Live Workshop package, they answer a short production questionnaire before paying. The assigned producer (Pablo or Giezer) reads the answers and confirms whether we can do it and what it costs. Only applies to Live Workshop.
+- **process**: For 'Live Workshop' bookings, clients must complete a production questionnaire before payment. The assigned producer reviews the answers to confirm feasibility and pricing. Clients must acknowledge that the final production price is confirmed by the producer after this review.
+
+- 2026-12-05T04:32:00.460Z — `clickup:1dfqjx6x6e5` (validation `b8621033-4ded-422a-a3ef-94f43d2e583f`)
+  - `e1` (source_body): Ahora: el cliente entra a https://orlandoeventvenue.org/production con su email o su reservation number y llena un formulario guiado.
+  - `e2` (source_child): Admin y staff de producción lo ven en el booking. El email sale solo 7 días antes, una vez por reserva, si está fully paid.
+  - `e3` (source_child): Equipo, desde ahora el run-of-show de cada evento ya no llega en un Google Doc. El cliente lo llena en la página del venue y ustedes lo ven en su portal.
+- **process**: OEV manages event production schedules (run-of-show) through a dedicated client portal (orlandoeventvenue.org/production). Clients submit details (timing, media, audio/lighting notes) via a guided form. The system automatically emails clients 7 days before the event if fully paid. Production staff access the consolidated schedule directly within the booking portal.
+
 ## Provenance
 
 - Source: `clickup_chat_thread` `8cqnrff-2077/80170035503796`

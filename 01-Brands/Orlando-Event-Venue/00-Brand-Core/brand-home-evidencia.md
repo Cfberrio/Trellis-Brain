@@ -170,6 +170,10 @@ We help corporate teams and local hosts run smooth, professional events via a fl
 - **fact**: The guest report submission window is from 1 hour before the reservation ends to 6 hours after the reservation ends.
 - **fact**: The OEV cancellation policy is 10% non-refundable, and this must be clearly stated across all guest-facing touchpoints (booking site, checkout, terms, emails, SMS, invoices, contracts, Stripe receipts, and office scripts).
 
+- 2026-12-05T04:31:37.064Z — `clickup:1dfqjx6x6zd` (validation `5e8a5ea7-6d4a-4d19-85ba-fe546c842850`)
+  - `e1` (source_child): Every 15 minutes the system checks GHL for texts marked failed or undelivered in the last 3 hours. New failures go to the office inbox (Orlandoeventvenue@gmail.com) in one email, with one card per failed text: guest, phone and booking (matched by phone number); the text that failed
+- **process**: OEV monitors GHL for failed or undelivered SMS messages every 15 minutes. New failures trigger an automated email alert to the office inbox (Orlandoeventvenue@gmail.com) containing the guest, phone number, booking details, and the specific text that failed.
+
 ## Provenance
 
 - Source: `clickup` `86e3gv11u`

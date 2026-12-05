@@ -70,6 +70,10 @@ brand_id: "st_joseph"
   - `e1` (source_child): If the staff approve the platform, I recommend sending the class reminders from the app, so the communication behind section E is on record and we can measure it class by class.
 - **process**: Communication with seekers regarding class reminders is managed via the platform to ensure records are maintained and measurable.
 
+- 2026-12-05T04:32:39.701Z — `clickup:1dfqjx6y2xh` (validation `6dc7cd81-04e1-4e2f-a638-97e341aa97a0`)
+  - `e1` (source_child): 30 unbaptized are attending and would enter on Dec 20, 26 if we take out the marriage cases (the Gutierrez couple, Stephen Davis and Robbie Phillips). On sponsor forms only Carina's is complete, Thomas Taylor's came in without the pastor's signature and seal, and Robbie, Lynn and Khiem have a sponsor but no form yet. The other 25 have nothing
+- **fact**: As of December 4, 2026, there are 30 unbaptized OCIA participants attending and eligible for the Rite of Entrance on Dec 20, 2026 (26 when excluding marriage special cases). Sponsor form completion is low (1 complete, 1 incomplete, 3 with sponsor but no form, 25 with nothing).
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`
