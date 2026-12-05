@@ -485,6 +485,10 @@ Revenue acumulado | $65,082.45
   - `1600600000060673` (source_child): Option A done (Dec 4): GHL user "MARKETING DR": email changed from luis@ to info@... Google Workspace: coach@ and luis@ deleted, data → info@. luis@, coach@ and coachluis@ are aliases of info@. Only info@ remains.
 - **process**: Discipline Rift standardizes on a single Google Workspace seat (info@disciplinerift.com) for administrative mailboxes. Marketing and automated emails are routed through GHL (using a dedicated subdomain admin.disciplinerift.com) to ensure deliverability and inbox placement without requiring additional Google seats.
 
+- 2026-12-05T21:23:35.874Z — `clickup:1dfqjx6y2q8` (validation `403d3491-dc39-40bb-96c9-340a827f87f6`)
+  - `e1` (source_child): The bot now recognizes these form messages. It only accepts one if the form submission is also saved in our database... It reads the parent's real name, email and message from that saved submission, not from the "info@" line.
+- **process**: The DR Gmail bot is configured to correctly identify and draft replies to website contact-form inquiries by reading the parent's details from the database submission rather than the 'info@' sender line, ensuring these inquiries are not skipped as internal mail.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`

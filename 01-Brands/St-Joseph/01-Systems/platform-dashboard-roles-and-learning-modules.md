@@ -78,6 +78,10 @@ brand_id: "st_joseph"
   - `e1` (source_child): the FOLLOW UP drafts are done... In the attendance for Mary, Eva has 7 unexcused and four people are at the limit of 3. Jim Cook needs his annulment checked with Giselle at the Diocese. Amy's draft is still waiting and the sponsor forms are due the 14th.
 - **fact**: As of December 4, 2026, OCIA attendance records show specific issues: some participants have reached absence limits, others require annulment verification, and there are requests for online catechism. Sponsor form completion remains low, with only one form fully complete.
 
+- 2026-12-05T21:24:04.439Z — `clickup:1dfqjx6y8cj` (validation `4ad6036d-4d6e-45df-b9cf-73ceec893125`)
+  - `e1` (source_child): The link is https://formation-foundations.lovable.app/find-my-leader... They type their full name, their email or their phone number and tap Find my leader. The page shows their small group and their leader's name... If we can't find them, the page says 'See Luis at the welcome table'.
+- **process**: The platform includes a public-facing 'Find my leader' lookup tool (formation-foundations.lovable.app/find-my-leader) that allows attendees to identify their small group and leader by entering their name, email, or phone number without requiring a login or OTP. The system remembers the user's device for future sessions and provides a fallback message to contact staff if no match is found.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`
