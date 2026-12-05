@@ -164,6 +164,16 @@ Use: Enter the code during checkout
   - `e3` (source_child): New subtask for ACH on leases: OEV leases: let payers choose card or ACH. We're onboarding a new lease payer who wants to pay by ACH. Build it into the permanent pay pages
 - **process**: Recurring lease invoices are sent automatically on the 2nd of each month. Payment links for these invoices are configured to be permanent and non-expiring, allowing the payer to use the same link for subsequent payments.
 
+- 2026-12-05T04:28:55.013Z — `clickup:1dfqjx6y59h` (validation `d58354d2-a715-4142-9651-3a0a898902c0`)
+  - `e1` (source_child): the choice happens one step earlier, on our own page orlandoeventvenue.org/pay/INV-xxxx. The payer sees two buttons, "Pay by bank (ACH)" and "Pay by card", and each opens a Stripe checkout with the right fee.
+  - `e2` (source_child): Creating an invoice (OEV Admin → Invoices → New): a new "Payment method" option with 3 choices: Card (default, same as before), ACH only, Payer's choice (card or ACH). ... Card: 3.75%, unchanged. ... ACH: 0.8%, max $5, paid by the payer
+- **process**: OEV lease invoices now support both credit card and ACH (US bank transfer) payment methods. The payer can choose the method on the permanent payment page (orlandoeventvenue.org/pay/INV-xxxx), or the admin can set the method per invoice. Card payments incur a 3.75% fee, while ACH payments incur a 0.8% fee (capped at $5), both paid by the customer. Invoices are only marked as 'paid' once Stripe confirms the funds.
+
+- 2026-12-05T04:29:20.501Z — `clickup:1dfqjx6wgtn` (validation `a318a16f-8377-42bf-af62-8b7ef77b620d`)
+  - `e1` (source_child): Payment link: https://buy.stripe.com/7sY00j4qL1iW7NXemc93y00. It doesn't expire. It takes one payment and then closes itself. When Daniel pays, the system marks the invoice paid and sends his receipt automatically.
+  - `e2` (source_child): The link never expires. It accepts one payment, then closes itself. ... When they pay, OEV Admin marks the invoice paid by itself.
+- **process**: OEV invoices should use non-expiring payment links (e.g., via Stripe Payment Links) to prevent payment failures caused by 24-hour link expiration. When a payment is made, the system automatically marks the invoice as paid.
+
 ## Provenance
 
 - Source: `clickup_chat_thread` `8cqnrff-2077/80170035503796`

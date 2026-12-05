@@ -14,6 +14,12 @@ brand_id: "trellis_core"
 - 2026-12-03T15:59:40.803Z — `clickup:1dfqjx6wtk7`
   - `e1` (source_child): Partly. Cursor can run jobs at night on its own servers, but for this job I don't recommend it. Running the Claude setup you already have on a nightly schedule gets you the same result, with fewer risks and nothing new to build.
 
+- 2026-12-05T04:27:15.372Z — `clickup:1dfqjx6wtk7` (validation `01a90581-d158-4327-9f90-78010f358e89`)
+  - `e1` (source_child): Running the Claude setup you already have on a nightly schedule gets you the same result, with fewer risks and nothing new to build.
+  - `e2` (source_child): Approved. I'll run the overnight Drive reorg myself with Claude on bypass permissions, not Cursor.
+  - `e3` (source_child): To be clear: we're going with your recommendation, the scheduled Claude run at night, not Cursor.
+- **decision**: The team will use a scheduled Claude run for the overnight Google Drive reorganization, rejecting the use of Cursor agents for this task.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6wtk7`

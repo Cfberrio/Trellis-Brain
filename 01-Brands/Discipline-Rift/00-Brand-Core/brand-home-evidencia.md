@@ -479,6 +479,12 @@ Revenue acumulado | $65,082.45
 - **fact**: The Gmail bot retrieval process was optimized to reduce token consumption by ~70% by sending a filtered list of teams and specific school/family details instead of the entire catalog.
 - **fact**: An automated AI health alert system was implemented to monitor bot failures (e.g., out of credit) and notify the team within 15 minutes.
 
+- 2026-12-05T04:29:49.424Z — `clickup:1dfqjx6wtyv` (validation `7910eb22-852a-4bca-90af-a74924d0dba6`)
+  - `1600600000055383` (source_child): GHL (LC Email) sends from a dedicated subdomain, admin.disciplinerift.com, through Mailgun. On the Oct 26 blast, SPF, DKIM and DMARC all pass and are aligned with disciplinerift.com. Inbox placement depends on that subdomain and its DKIM key, not on the mailbox name.
+  - `1600600000059683` (source_child): Cris, go with Option A: 1 seat (info@). ... switch the GHL sender to info@, transfer anything worth keeping to info@, delete the extra users, add the aliases (luis@, coach@, coachluis@ → info@)
+  - `1600600000060673` (source_child): Option A done (Dec 4): GHL user "MARKETING DR": email changed from luis@ to info@... Google Workspace: coach@ and luis@ deleted, data → info@. luis@, coach@ and coachluis@ are aliases of info@. Only info@ remains.
+- **process**: Discipline Rift standardizes on a single Google Workspace seat (info@disciplinerift.com) for administrative mailboxes. Marketing and automated emails are routed through GHL (using a dedicated subdomain admin.disciplinerift.com) to ensure deliverability and inbox placement without requiring additional Google seats.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`
