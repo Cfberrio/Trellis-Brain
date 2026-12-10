@@ -184,6 +184,16 @@ Use: Enter the code during checkout
   - `e3` (source_child): Equipo, desde ahora el run-of-show de cada evento ya no llega en un Google Doc. El cliente lo llena en la página del venue y ustedes lo ven en su portal.
 - **process**: OEV manages event production schedules (run-of-show) through a dedicated client portal (orlandoeventvenue.org/production). Clients submit details (timing, media, audio/lighting notes) via a guided form. The system automatically emails clients 7 days before the event if fully paid. Production staff access the consolidated schedule directly within the booking portal.
 
+- 2026-12-10T04:25:18.289Z — `clickup:1dfqjx6wgtn` (validation `777460fb-c640-45f6-9868-355172ee0ccb`)
+  - `e1` (source_child): On any of Daniel's 5 bookings in OEV Admin, the "Week balance" card sends ONE invoice for $1,131.25 with a /pay link that doesn't expire. When he pays, all 5 bookings switch to Fully Paid on their own.
+  - `e2` (source_child): Staff-notify fix (193d8ff): reschedule-booking, sync-ghl-calendar and daily-health-check redeployed today. Live.
+- **process**: For multi-day bookings, the remaining balance can be collected via a single invoice with a non-expiring payment link, which automatically updates the status of all associated bookings upon payment.
+- **fact**: Staff are notified of booking date or hour changes through redeployed system functions (reschedule-booking, sync-ghl-calendar, and daily-health-check).
+
+- 2026-12-10T04:26:21.696Z — `clickup:1dfqjx6y5d8` (validation `97a4d917-5fac-4f28-9a9e-26c087bdca97`)
+  - `e1` (source_body): When a client selects the Live Workshop package, they answer a short production questionnaire before paying. The assigned producer (Pablo or Giezer) reads the answers and confirms whether we can do it and what it costs. Only applies to Live Workshop.
+- **process**: For 'Live Workshop' bookings, clients must complete a production questionnaire before payment. The assigned producer reviews the answers to confirm feasibility and pricing. Clients must check a confirmation box acknowledging that the final production price is subject to producer review.
+
 ## Provenance
 
 - Source: `clickup_chat_thread` `8cqnrff-2077/80170035503796`

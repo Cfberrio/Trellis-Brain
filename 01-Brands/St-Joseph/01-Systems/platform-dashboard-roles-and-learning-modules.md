@@ -99,6 +99,15 @@ brand_id: "st_joseph"
   - `e1` (source_child): the FOLLOW UP drafts are done, nothing sent. Out of 71 emails, 8 got a new draft and 10 already had the one from 12/1 that you haven't sent yet. The rest you'd already answered, or they're bounces, reactions or past events. The urgent ones: Darius Jackson wants to do OCIA online (CatechismClass.com) and that's a call for you, Mary or Fr. Ben. In the attendance for Mary, Eva has 7 unexcused and four people are at the limit of 3. Jim Cook needs his annulment checked with Giselle at the Diocese. Amy's draft is still waiting and the sponsor forms are due the 14th.
 - **fact**: As of December 4, 2026, OCIA attendance records show specific issues: some participants have reached absence limits, others require annulment verification, and there are requests for online catechism. Sponsor form completion remains low, with only one form fully complete.
 
+- 2026-12-10T04:27:19.566Z — `clickup:1dfqjx6y8cj` (validation `b47adb36-7ced-4019-ac00-c2a92b2f1993`)
+  - `e1` (source_child): Yes, make the lookup private: email or phone only, no name search. Anyone who has someone's full name shouldn't be able to see their group. While you're in there, show the meeting place next to the leader.
+  - `e2` (source_child): The lookup only works with the email or phone each person registered with now. If someone types a name, the page asks for an email or phone instead, so nobody can see a person's group just by knowing their name.
+  - `e3` (source_child): Some parents and kids use the same phone but are in different groups. In that case the page asks 'type your first name too' and then shows only that person's group.
+  - `e4` (source_child): Each group now has a meeting place that shows under the leader on the attendee's phone. To fill it in, go to Leaders, Groups tab, click the pencil on a group and type where it meets
+  - `e5` (source_child): The new Meeting place field is right under Season of life.
+- **process**: The 'Find my leader' lookup tool (formation-foundations.lovable.app/find-my-leader) allows attendees to identify their small group, leader, and meeting place by entering their registered email or phone number. Name-based lookups are disabled to protect privacy. If a phone is shared by family members, the system prompts for a first name to distinguish between users.
+- **process**: Group meeting locations are managed by staff or leaders in the dashboard under the 'Groups' tab by editing the 'Meeting place' field for each group.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`

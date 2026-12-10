@@ -14,6 +14,10 @@ brand_id: "orlando_event_venue"
 - 2026-12-05T04:28:28.872Z — `clickup:1dfqjx6x0p9`
   - `e1` (source_child): Staff ve manteles (color + cantidad) y setup, pagado o pendiente, con check de 'set out'. ... Staff ve 'Set out before doors open' en el evento y en la lista /staff; limpieza marca cada ítem y queda quién y a qué hora.
 
+- 2026-12-10T04:25:48.989Z — `clickup:1dfqjx6x0p9` (validation `fde684d3-2b79-4508-879c-5f8db2585ceb`)
+  - `e1` (source_child): Staff (when they log in with their email code): • My Bookings → each event card shows a green line, e.g. '10 white tablecloths · Paid' (screenshot 1). • They open the event → a box 'Set out before doors open' lists what to put out (screenshot 2): – tablecloths: how many + color
+- **fact**: Staff view for each event includes a 'Prep checklist' showing tablecloth requirements (quantity, color) and payment status (Paid/Pending), with a 'set out' checkbox for cleaning staff to confirm completion before doors open.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6x0p9`

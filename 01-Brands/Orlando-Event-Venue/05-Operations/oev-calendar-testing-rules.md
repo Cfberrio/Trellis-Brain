@@ -14,6 +14,10 @@ brand_id: "orlando_event_venue"
 - 2026-12-04T11:35:47.523Z — `clickup:1dfqjx6x053`
   - `e1` (source_body): Rule going forward Never test on the live production calendar. Use a separate test calendar or a sandbox sub‑account. If you have no choice, delete every test event in the same session. Don't leave them for later. Use test dates far outside the booking window, mark them clearly ("ZZ TEST – DELETE") and use an obvious test color.
 
+- 2026-12-10T04:24:12.718Z — `clickup:1dfqjx6x053` (validation `361f191b-f0dd-4c9b-b672-01f7656e890b`)
+  - `e1` (source_child): The calendar staff look at is a copy. The original lives in GHL, in the "OEV BOOKINGS" calendar, and GHL copies every appointment into Google... Erasing an event in Google alone doesn't fix it; you have to erase it in GHL. So I erased them in GHL, and Google removed its copies within seconds.
+- **rule**: When cancelling an event in the source system (GHL), verify that the event is also removed from the synced Google Calendar. If it persists, it must be manually deleted.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6x053`
