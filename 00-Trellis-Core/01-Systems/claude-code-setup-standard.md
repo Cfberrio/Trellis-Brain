@@ -15,6 +15,11 @@ brand_id: "trellis_core"
 - 2026-11-18T04:40:16.591Z — `clickup_doc_page:8cqnrff-27657/8cqnrff-41157`
   - `e1` (source_body): Documento vivo. Es la fuente oficial de lo que tiene que estar prendido en cada sesión de Claude Code en la agencia. Cada vez que se agregue o se quite algo, se actualiza aquí primero.
 
+- 2026-12-10T04:28:20.755Z — `clickup_doc_page:8cqnrff-27657/8cqnrff-41157` (validation `fb9b88fd-a9d6-4b16-93d0-c8eaa45b5fdf`)
+  - `e1` (source_body): Claude arma cada sesión con cuatro capas. Las tres primeras se cargan antes de que escribamos nada. ... Repo (.claude/ dentro del proyecto) viaja por git: CLAUDE.md + AGENTS.md + rules/05-cris-2026.md
+- **process**: Claude Code sessions are structured in four layers: Account (claude.ai), Computer (~/.claude), Repository (.claude/), and User Input. Each layer is loaded sequentially before any user interaction.
+- **rule**: Repository-specific configurations (CLAUDE.md, AGENTS.md, rules, hooks) must be maintained within the .claude/ folder of each project to ensure correct agent behavior and review gate enforcement.
+
 ## Provenance
 
 - Source: `clickup_doc_page` `8cqnrff-27657/8cqnrff-41157`
