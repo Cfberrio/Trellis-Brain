@@ -16,6 +16,10 @@ brand_id: "discipline_rift"
   - `e1` (source_child): Correction to the rule: every video and every piece of content we generate is stored in the Trellis Drive, not the brand's Drive. Trellis is the one we pay storage for, and it's where all our models are connected. A brand's Drive only holds that brand's operational documents
   - `e2` (source_body): Name files clearly: <Brand> – <Topic> – <version/date>.mp4.
 
+- 2026-12-10T04:15:58.471Z — `clickup:1dfqjx6wn13` (validation `f5413c34-43c9-494e-bafe-b1594f4f36df`)
+  - `e1` (source_child): Correction to the rule: every video and every piece of content we generate is stored in the Trellis Drive, not the brand's Drive. Trellis is the one we pay storage for, and it's where all our models are connected. A brand's Drive only holds that brand's operational documents
+- **rule**: All generated content (videos, scripts, thumbnails, etc.) must be stored in the Trellis Drive. Brand-specific drives are reserved for operational documents like schedules.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6wn13`

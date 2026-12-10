@@ -82,6 +82,15 @@ brand_id: "st_joseph"
   - `e1` (source_child): The link is https://formation-foundations.lovable.app/find-my-leader... They type their full name, their email or their phone number and tap Find my leader. The page shows their small group and their leader's name... If we can't find them, the page says 'See Luis at the welcome table'.
 - **process**: The platform includes a public-facing 'Find my leader' lookup tool (formation-foundations.lovable.app/find-my-leader) that allows attendees to identify their small group and leader by entering their name, email, or phone number without requiring a login or OTP. The system remembers the user's device for future sessions and provides a fallback message to contact staff if no match is found.
 
+- 2026-12-10T04:14:16.069Z — `clickup:1dfqjx6x6zf` (validation `5ce8b207-e138-4042-8a6d-7855bb7ed9bf`)
+  - `e1` (source_child): If the staff approve the platform, I recommend sending the class reminders from the app, so the communication behind section E is on record and we can measure it class by class.
+- **process**: Communication with seekers regarding class reminders is managed via the platform to ensure records are maintained and measurable.
+
+- 2026-12-10T04:16:26.446Z — `clickup:1dfqjx6wrg9` (validation `b8bdf8b4-274d-449b-816d-95fa609ad89c`)
+  - `e1` (source_body): Use the St. Joseph directory as the source of truth for names and emails. ... If you can't answer something without me, don't guess. Put the question in the Open Questions doc for St. Joseph, not in this task's comments, and leave the draft with a clear [LUIS: …] placeholder.
+- **process**: The St. Joseph directory is the source of truth for candidate names and emails when drafting follow-up communications.
+- **process**: Unanswered emails requiring attention are drafted by staff for review; if a response requires specific authority, it is flagged with a [LUIS: ...] placeholder for the coordinator.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`

@@ -17,6 +17,13 @@ brand_id: "trellis_core"
   - `e1` (source_body): Every login used to work on each Grok bot is saved in Grok → Settings → Bots → Vault... Name each item <Bot> — <System>... Don't paste passwords into ClickUp, Slack or reports. Only the Vault.
   - `e2` (source_child): the Laila bot is blocked on this... her Oscar login still isn't saved for me to use... Do today: save Laila's Oscar credentials in the Grok Vault... Post here when each one is saved, with bot names only and never the credentials
 
+- 2026-12-10T04:15:06.447Z — `clickup:1dfqjx6wgu8` (validation `85ef7872-e9c4-472d-9430-ec0c44bc1930`)
+  - `e1` (source_body): Goal: Every login used to work on each Grok bot is saved in Grok → Settings → Bots → Vault.
+  - `e2` (source_child): the Laila bot is blocked on this... her Oscar login still isn't saved for me to use.
+  - `e3` (source_child): Done
+  - `e4` (source_child): Approved.
+- **process**: When a bot is blocked due to missing credentials, the required login must be added to the Grok Vault, and the task must be updated with a comment confirming the action (without revealing credentials) to allow the bot to retry.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6wgu8`

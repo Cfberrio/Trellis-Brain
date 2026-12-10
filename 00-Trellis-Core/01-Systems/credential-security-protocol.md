@@ -16,6 +16,11 @@ brand_id: "trellis_core"
   - `e1` (source_body): Remove the keys from all 11 files. Revoke them in GitHub and issue new ones, stored outside the rules (env / keychain). Check that no other file still holds a key.
   - `e2` (source_child): All old GitHub keys are dead and out of the Claude config files... Three were still live: classic tokens on the Cfberrio account with full admin scopes... revoked through the GitHub revocation API
 
+- 2026-12-10T04:15:36.488Z — `clickup:1dfqjx6wmf0` (validation `92e188c5-b11e-43e3-9396-a94fbb4b9fa8`)
+  - `e1` (source_body): Remove the keys from all 11 files. Revoke them in GitHub and issue new ones, stored outside the rules (env / keychain). Check that no other file still holds a key.
+  - `e2` (source_child): All old GitHub keys are dead and out of the Claude config files... Three were still live: classic tokens on the Cfberrio account with full admin scopes... revoked through the GitHub revocation API
+- **fact**: The credential security protocol was successfully executed: 11 Claude config rules were cleaned, and compromised GitHub keys were revoked via the GitHub API.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6wmf0`

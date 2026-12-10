@@ -489,6 +489,10 @@ Revenue acumulado | $65,082.45
   - `e1` (source_child): The bot now recognizes these form messages. It only accepts one if the form submission is also saved in our database... It reads the parent's real name, email and message from that saved submission, not from the "info@" line.
 - **process**: The DR Gmail bot is configured to correctly identify and draft replies to website contact-form inquiries by reading the parent's details from the database submission rather than the 'info@' sender line, ensuring these inquiries are not skipped as internal mail.
 
+- 2026-12-10T04:17:06.287Z — `clickup:1dfqjx6y2q8` (validation `9cc6ec7d-541f-4fd8-8ef8-827a0ca3c55f`)
+  - `e1` (source_child): The bot now recognizes these form messages. It only accepts one if the form submission is also saved in our database... It reads the parent's real name, email and message from that saved submission, not from the "info@" line.
+- **process**: The Gmail bot is configured to identify website contact-form messages by reading the parent's details from the saved database submission rather than the 'info@' sender line, ensuring a draft reply is created for the parent.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`
