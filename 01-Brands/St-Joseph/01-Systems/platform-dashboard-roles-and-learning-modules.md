@@ -91,6 +91,14 @@ brand_id: "st_joseph"
 - **process**: The St. Joseph directory is the source of truth for candidate names and emails when drafting follow-up communications.
 - **process**: Unanswered emails requiring attention are drafted by staff for review; if a response requires specific authority, it is flagged with a [LUIS: ...] placeholder for the coordinator.
 
+- 2026-12-10T04:18:15.521Z — `clickup:1dfqjx6y2xh` (validation `d9b67828-6d32-4f58-b096-3a00e6417003`)
+  - `e1` (source_child): 30 unbaptized are attending and would enter on Dec 20, 26 if we take out the marriage cases (the Gutierrez couple, Stephen Davis and Robbie Phillips). On sponsor forms only Carina's is complete, Thomas Taylor's came in without the pastor's signature and seal, and Robbie, Lynn and Khiem have a sponsor but no form yet. The other 25 have nothing
+- **fact**: As of December 4, 2026, there are 30 unbaptized OCIA participants attending and eligible for the Rite of Entrance on Dec 20, 2026 (26 when excluding marriage special cases). Sponsor form completion is low (1 complete, 1 incomplete, 3 with sponsor but no form, 25 with nothing).
+
+- 2026-12-10T04:18:30.008Z — `clickup:1dfqjx6y5c7` (validation `168295d7-23ac-4e06-9dc7-d141fc5ce77d`)
+  - `e1` (source_child): the FOLLOW UP drafts are done, nothing sent. Out of 71 emails, 8 got a new draft and 10 already had the one from 12/1 that you haven't sent yet. The rest you'd already answered, or they're bounces, reactions or past events. The urgent ones: Darius Jackson wants to do OCIA online (CatechismClass.com) and that's a call for you, Mary or Fr. Ben. In the attendance for Mary, Eva has 7 unexcused and four people are at the limit of 3. Jim Cook needs his annulment checked with Giselle at the Diocese. Amy's draft is still waiting and the sponsor forms are due the 14th.
+- **fact**: As of December 4, 2026, OCIA attendance records show specific issues: some participants have reached absence limits, others require annulment verification, and there are requests for online catechism. Sponsor form completion remains low, with only one form fully complete.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`

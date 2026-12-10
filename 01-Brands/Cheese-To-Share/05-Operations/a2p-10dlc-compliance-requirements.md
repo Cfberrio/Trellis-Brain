@@ -14,6 +14,10 @@ brand_id: "cheese_to_share"
 - 2026-12-05T21:22:29.999Z — `clickup:86e3xz51y`
   - `e1` (source_child): Site: all 6 blockers fixed and live... Two separate SMS checkboxes (booking / offers), unchecked by default and optional, on /contact and /catering/order... /privacy has an SMS section; /sms-terms is live; footer links to both... Consent copy matches the submission package word for word
 
+- 2026-12-10T04:19:46.285Z — `clickup:86e3xz51y` (validation `c9b62cc0-f5e4-49b0-92d6-2cc6936c954f`)
+  - `e1` (source_child): Site: all 6 blockers fixed and live. GHL account: 2 of 3 fixed today... Two separate SMS checkboxes (booking / offers), unchecked by default and optional, on /contact and /catering/order... /privacy has an SMS section; /sms-terms is live; footer links to both... Consent copy matches the submission package word for word
+- **rule**: A2P 10DLC compliance requires: 1) Live Privacy Policy and Terms pages; 2) SMS consent checkboxes must be optional, unchecked by default, and not triggered by 'Accept all' buttons; 3) SMS consent must be present on all phone-collection forms (contact, catering/booking); 4) Website phone numbers must match the registered sending number; 5) Consent copy must match the submission package word-for-word.
+
 ## Provenance
 
 - Source: `clickup` `86e3xz51y`

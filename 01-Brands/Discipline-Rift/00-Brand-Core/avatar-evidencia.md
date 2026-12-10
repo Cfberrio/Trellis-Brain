@@ -307,6 +307,10 @@ brand_id: "discipline_rift"
   - `e1` (source_child): At 11:36 AM she started /register with her new email. The code reached her and she verified it. That created a second, empty login for the gmail. When she submitted, the system tried to create a new parent with her same phone. The parent table allows only one parent per phone → the save failed
 - **fact**: Parents with existing accounts who attempt to register with a new email address but the same phone number encounter a registration failure because the system enforces a one-parent-per-phone rule, causing a duplicate account creation error.
 
+- 2026-12-10T04:19:13.426Z — `clickup:1dfqjx6y5r3` (validation `37e89ba6-e9f7-4c91-8930-d176592b3fbc`)
+  - `e1` (source_child): At 11:36 AM she started /register with her new email. The code reached her and she verified it. That created a second, empty login for the gmail. When she submitted, the system tried to create a new parent with her same phone. The parent table allows only one parent per phone → the save failed
+- **fact**: When an existing parent attempts to register using a new email address, the system may create a duplicate, empty account. Because the parent's phone number is already associated with their original account, the registration process fails due to a duplicate phone number constraint, preventing the parent from completing the registration.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3m7j`
