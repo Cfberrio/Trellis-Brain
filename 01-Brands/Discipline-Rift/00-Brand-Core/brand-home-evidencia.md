@@ -503,6 +503,14 @@ Revenue acumulado | $65,082.45
   - `e2` (source_child): This proposal task is done. I'm closing it as "realizado".
 - **decision**: The disciplinerift.com homepage navigation (top bubbles and burger menu) will be unified to show the same items, ensuring consistent user experience across mobile and desktop.
 
+- 2026-12-11T06:54:46.229Z — `clickup_doc_page:8cqnrff-28697/8cqnrff-42557#brand=discipline_rift` (validation `ff8de9e9-c86f-4eda-aae8-db9ed8502830`)
+  - `e1` (source_body): DR | no (solo "DR Volleyball Club" sin reclamar, 1 reseña) | 0 | sin perfil | sin medir (captcha) | no access: Luis | no access: Luis | 75 / 92 | sin herramienta | 0 | 10 dic 2026
+- **fact**: As of December 2026, Discipline Rift has no active Google Business profile (only an unclaimed 'DR Volleyball Club' listing with 1 review), 0 reviews, and no measurable indexed pages.
+
+- 2026-12-11T06:55:59.455Z — `clickup_chat_thread:8cqnrff-9037/80170045631531` (validation `330fb1bc-25ff-49c8-b1a3-aa8542e115df`)
+  - `e1` (source_body): Unfortunately, the Village Park Volleyball team has been canceled this season due to low registration. We did not reach the minimum number of students needed to run the program as planned. No practices will take place, and all registered families are being fully refunded.
+- **fact**: Discipline Rift programs require a minimum number of student registrations to proceed; seasons that do not meet this threshold are canceled, and families are fully refunded.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`

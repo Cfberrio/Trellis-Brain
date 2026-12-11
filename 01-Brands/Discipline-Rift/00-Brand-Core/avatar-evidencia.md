@@ -315,6 +315,10 @@ brand_id: "discipline_rift"
   - `e1` (source_child): I used the dashboard's normal manual enroll (Add to Team). So Matine shows on the roster and in the coach view, and gets the same reminders as any paid kid.
 - **fact**: Manual enrollment is a valid operational workaround for parents who cannot or will not create an account, ensuring the child is correctly rostered and receives all automated communications.
 
+- 2026-12-11T06:53:17.126Z — `clickup_chat_thread:8cqnrff-9037/80170045638495` (validation `641d1f83-38e9-424f-aed3-7108b5a7a621`)
+  - `e1` (source_body): Discipline Rift: confirming that Windermere flag football stays on FRIDAYS, 3:15 to 4:15 PM at the pavilion. We looked at moving to Thursdays and the school was not able to accommodate us, so nothing changes. Same day, time, place and coach.
+- **fact**: Discipline Rift maintains consistent practice schedules (day, time, location) for on-campus seasons, communicating changes directly to parents when school facility availability requires adjustments.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3m7j`
