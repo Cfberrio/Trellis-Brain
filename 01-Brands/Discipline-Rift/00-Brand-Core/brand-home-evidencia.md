@@ -498,6 +498,11 @@ Revenue acumulado | $65,082.45
 - **process**: The Codex AI agent must be enabled via the '/codex:setup --enable-review-gate' command from within the Claude interface to ensure the review gate hook is active for all repositories, including DR.
 - **fact**: The Discipline Rift project in OpenAI has a hard monthly limit of US$450, and the Codex CLI is configured to use the 'gpt-5.6-sol' model in high mode.
 
+- 2026-12-11T06:48:45.247Z — `clickup:1dfqjx6yxkz` (validation `c00d3c9f-eae5-456f-bb79-5bc2be27a307`)
+  - `e1` (source_body): Luis's words: "keep the burger section on there but the same things that are found under that burger menu to be found on the white … bubbles … with the blue font … for the top bubbles to be the same thing as the burger."
+  - `e2` (source_child): This proposal task is done. I'm closing it as "realizado".
+- **decision**: The disciplinerift.com homepage navigation (top bubbles and burger menu) will be unified to show the same items, ensuring consistent user experience across mobile and desktop.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`

@@ -311,6 +311,10 @@ brand_id: "discipline_rift"
   - `e1` (source_child): At 11:36 AM she started /register with her new email. The code reached her and she verified it. That created a second, empty login for the gmail. When she submitted, the system tried to create a new parent with her same phone. The parent table allows only one parent per phone → the save failed
 - **fact**: When an existing parent attempts to register using a new email address, the system may create a duplicate, empty account. Because the parent's phone number is already associated with their original account, the registration process fails due to a duplicate phone number constraint, preventing the parent from completing the registration.
 
+- 2026-12-11T06:48:11.942Z — `clickup:1dfqjx6yww9` (validation `64a3453e-5b68-46a7-9af9-a7c31cdeb4ac`)
+  - `e1` (source_child): I used the dashboard's normal manual enroll (Add to Team). So Matine shows on the roster and in the coach view, and gets the same reminders as any paid kid.
+- **fact**: Manual enrollment is a valid operational workaround for parents who cannot or will not create an account, ensuring the child is correctly rostered and receives all automated communications.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3m7j`

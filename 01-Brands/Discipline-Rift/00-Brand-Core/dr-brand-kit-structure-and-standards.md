@@ -17,6 +17,13 @@ brand_id: "discipline_rift"
   - `e2` (source_body): Brand-Kit 01_Logos: Primary / Secondary / Seal-Icon / Sport-Variations, with subfolders by format: SVG-PDF-EPS / PNG 02_Colors-Typography 03_Brand-Manual: the manual PDF plus a one-page quick guide 04_Templates, if any exist 99_Archived: old logos, clearly labeled by year
   - `e3` (source_body): Sport colors: Soccer: red #D50C3D. Yes. Flag football: no navy. Keep the same DR blue and the same blue logo.
 
+- 2026-12-11T06:52:43.336Z — `clickup:1dfqjx6wndn#brand=discipline_rift` (validation `9aab7b30-f67c-4848-97ee-11e4c1691a05`)
+  - `e1` (source_body): Open any of the three brand kits and you get the same folders in the same order. There is no "Blanket" folder anymore. ... 01_Logos Primary, Secondary, Seal-Icon and Sport-Variations. ... 02_Colors-Typography The color page with HEX, RGB and CMYK ... 03_Brand-Manual The manual and a one-page quick guide ... 04_Templates Templates ... 05_Brand-Assets Merch, patterns, profile pictures, graphics, banners, menu.
+  - `e2` (source_body): Brand-Kit 01_Logos: Primary / Secondary / Seal-Icon / Sport-Variations, with subfolders by format: SVG-PDF-EPS / PNG 02_Colors-Typography 03_Brand-Manual: the manual PDF plus a one-page quick guide 04_Templates, if any exist 99_Archived: old logos, clearly labeled by year
+  - `e3` (source_body): Sport colors: Soccer: red #D50C3D. Yes. Flag football: no navy. Keep the same DR blue and the same blue logo.
+- **rule**: Discipline Rift brand assets are organized in the Trellis Drive under 'Brand-Kit' with a standardized structure: 01_Logos (Primary, Secondary, Seal-Icon, Sport-Variations), 02_Colors-Typography, 03_Brand-Manual, 04_Templates, and 05_Brand-Assets.
+- **fact**: The Discipline Rift brand color palette includes specific sport-based colors: red (#D50C3D) for soccer, and the standard DR blue for flag football.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6wndn#brand=discipline_rift`
