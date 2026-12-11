@@ -18,6 +18,10 @@ brand_id: "orlando_event_venue"
   - `e1` (source_child): The calendar staff look at is a copy. The original lives in GHL, in the "OEV BOOKINGS" calendar, and GHL copies every appointment into Google... Erasing an event in Google alone doesn't fix it; you have to erase it in GHL. So I erased them in GHL, and Google removed its copies within seconds.
 - **rule**: When cancelling an event in the source system (GHL), verify that the event is also removed from the synced Google Calendar. If it persists, it must be manually deleted.
 
+- 2026-12-11T06:46:56.310Z — `clickup:1dfqjx6x053` (validation `36c2a448-835c-420f-a1e5-758ea16dd59f`)
+  - `e1` (source_child): The calendar staff look at is a copy. The original lives in GHL, in the "OEV BOOKINGS" calendar, and GHL copies every appointment into Google... Erasing an event in Google alone doesn't fix it; you have to erase it in GHL. So I erased them in GHL, and Google removed its copies within seconds.
+- **rule**: When cancelling an event in the source system (GHL), verify that the event is also removed from the synced Google Calendar. If it persists, it must be manually deleted.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6x053`

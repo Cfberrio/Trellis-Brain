@@ -108,6 +108,13 @@ brand_id: "st_joseph"
 - **process**: The 'Find my leader' lookup tool (formation-foundations.lovable.app/find-my-leader) allows attendees to identify their small group, leader, and meeting place by entering their registered email or phone number. Name-based lookups are disabled to protect privacy. If a phone is shared by family members, the system prompts for a first name to distinguish between users.
 - **process**: Group meeting locations are managed by staff or leaders in the dashboard under the 'Groups' tab by editing the 'Meeting place' field for each group.
 
+- 2026-12-11T06:46:42.154Z — `clickup:1dfqjx6y8cj` (validation `92746f63-7d9e-4324-af40-e2407a963172`)
+  - `e1` (source_child): Yes, make the lookup private: email or phone only, no name search. Anyone who has someone's full name shouldn't be able to see their group. While you're in there, show the meeting place next to the leader.
+  - `e2` (source_child): It's live. The lookup only works with the email or phone each person registered with now. If someone types a name, the page asks for an email or phone instead... Each group now has a meeting place that shows under the leader on the attendee's phone.
+  - `e3` (source_child): The page that opens from the QR only accepts the email or the phone number the person registered with. If someone types a name, the page tells them names aren't accepted... Every group now has a Meeting place field.
+- **process**: The 'Find my leader' lookup tool (formation-foundations.lovable.app/find-my-leader) allows attendees to identify their small group, leader, and meeting place by entering their registered email or phone number. If a shared phone is used, the system requests a first name to distinguish users. The tool does not allow name-based lookups to protect privacy, and it provides a fallback message to contact staff if no match is found.
+- **process**: Group meeting locations are managed by staff or leaders in the dashboard under the 'Groups' tab by editing the group details to include a 'Meeting place' field, which then displays on the attendee's lookup page.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`

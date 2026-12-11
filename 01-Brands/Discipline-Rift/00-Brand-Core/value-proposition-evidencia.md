@@ -40,6 +40,12 @@ brand_id: "discipline_rift"
   - `e3` (source_child): any edit we make to a team's scheduled practices (cancel, move, add a make-up) will show up automatically in every parent's calendar through the invite connection.
 - **decision**: Discipline Rift will implement calendar invites (organized by DR) for parents to sync season schedules, replacing the previously planned subscribable ICS feed. This approach enables real-time event updates, automatic deletion of cancelled practices/seasons, and prevents duplicate event creation.
 
+- 2026-12-11T06:46:15.340Z — `clickup:1dfqjx6w4uv` (validation `875dc0fe-9026-4a14-a4ef-2f368e7ed355`)
+  - `e1` (source_child): Luma uses an invite, not a feed, and that's the only way to get the real duplicate block and real deletion you want. I recommend we switch to invites (one per child per season)
+  - `e2` (source_child): That confirms invites are the right way, not the feed.
+  - `e3` (source_child): From then on, whenever we change that team's schedule, their calendar fixes itself. Nobody on our side has to do anything extra.
+- **decision**: Discipline Rift will use calendar invites (organized by DR) for parents to sync season schedules, enabling real-time updates, automatic deletion of cancelled practices, and duplicate prevention.
+
 ## Provenance
 
 - Source: `clickup_doc_page` `8cqnrff-16057/8cqnrff-18597`

@@ -493,6 +493,11 @@ Revenue acumulado | $65,082.45
   - `e1` (source_child): The bot now recognizes these form messages. It only accepts one if the form submission is also saved in our database... It reads the parent's real name, email and message from that saved submission, not from the "info@" line.
 - **process**: The Gmail bot is configured to identify website contact-form messages by reading the parent's details from the saved database submission rather than the 'info@' sender line, ensuring a draft reply is created for the parent.
 
+- 2026-12-11T06:43:57.471Z — `clickup_doc_page:8cqnrff-27657/8cqnrff-42197#brand=discipline_rift` (validation `f4c2e523-5492-4ffa-8b23-b7b50e6f6833`)
+  - `e1` (source_body): De ahora en adelante: prenderlo siempre desde dentro de Claude con "/codex:setup --enable-review-gate". ... Tope del proyecto DR | US$450 al mes, límite duro
+- **process**: The Codex AI agent must be enabled via the '/codex:setup --enable-review-gate' command from within the Claude interface to ensure the review gate hook is active for all repositories, including DR.
+- **fact**: The Discipline Rift project in OpenAI has a hard monthly limit of US$450, and the Codex CLI is configured to use the 'gpt-5.6-sol' model in high mode.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`
