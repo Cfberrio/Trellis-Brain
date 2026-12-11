@@ -174,6 +174,14 @@ We help corporate teams and local hosts run smooth, professional events via a fl
   - `e1` (source_child): Every 15 minutes the system checks GHL for texts marked failed or undelivered in the last 3 hours. New failures go to the office inbox (Orlandoeventvenue@gmail.com) in one email, with one card per failed text: guest, phone and booking (matched by phone number); the text that failed
 - **process**: OEV monitors GHL for failed or undelivered SMS messages every 15 minutes. New failures trigger an automated email alert to the office inbox (Orlandoeventvenue@gmail.com) containing the guest, phone number, booking details, and the specific text that failed.
 
+- 2026-12-11T06:41:42.611Z — `clickup:1dfqjx6x6zd` (validation `3aef21d9-3b17-481a-a3ff-67134bca8b16`)
+  - `e1` (source_child): C1 – R1 door-code text Already fixed by the 11/9 copy rewrite (applied late November). Now 1 segment (was 9–10). ... C3 – Missed-call text Applied today, your approved copy: 158 characters, 1 segment (was 179, 2 segments).
+  - `e2` (source_child): The missed-call text now goes only to new leads, at most once every 24 hours. ... It only keeps going if the contact has no OEV Reservation Number (meaning no paid booking) and hasn't gotten this text in the last 24 hours.
+  - `e3` (source_child): Failed-SMS alert: how it works. Every 15 minutes the system checks GHL for texts marked failed or undelivered in the last 3 hours. New failures go to the office inbox (Orlandoeventvenue@gmail.com)
+  - `e4` (source_child): Approved. Good cut: $1.58 to $1.45 per booking.
+- **process**: OEV communication strategy optimizes SMS costs by using plain text to minimize segments (e.g., R1 door-code text reduced to 1 segment) and automating missed-call texts to target only new leads (max 1 per 24h).
+- **fact**: The OEV communication cost optimization project reduced the average cost per booking from $1.58 to $1.45.
+
 ## Provenance
 
 - Source: `clickup` `86e3gv11u`

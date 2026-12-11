@@ -49,6 +49,15 @@ brand_id: "trellis_core"
 - **process**: Claude Code session setup requires specific hooks, MCPs, and environment variables. Headroom is disabled due to compatibility issues. Composio is an MCP. St. Joseph is a project requiring rules and hooks. Notion, Lovable, and Figma plugins have been removed to optimize token usage.
 - **fact**: Codex project budget limit is managed to prevent service interruption; the current limit is 450 USD to accommodate active usage and credit expiration.
 
+- 2026-12-11T06:42:12.075Z — `clickup:1dfqjx6v2y9` (validation `f0e6e291-9032-4fba-9435-52d14d544761`)
+  - `e1` (source_body): Quité Notion y Lovable repetidos, que pedían login en cada sesión, desinstalé los plugins Figma y Lovable y saqué el hook viejo de Headroom.
+  - `e2` (source_body): Lo subí a 450, que es lo gastado más todo el saldo (369.57 dólares, de los que 119.57 vencen el 11 dic y 250 el 18 dic).
+  - `e3` (source_child): Headroom está detenido y ya no arranca solo. El programa sigue instalado por si hay que volver. Saqué los 12 hooks de Pixel Agents.
+  - `e4` (source_child): Doc: Estructura Claude, setup de cada sesión. Resumen con diagramas y 7 sub-páginas: hallazgos, repos y reglas, hooks, plugins/skills/agentes, conectores, Codex, por computadora.
+  - `e5` (note): Claude Code sessions require a standardized setup including specific hooks, MCPs, and environment variables to ensure consistent performance and token efficiency.
+- **process**: Claude Code session setup is standardized via a living document ('Estructura Claude, setup de cada sesión') covering hooks, MCPs, skills, and environment variables. Sessions should be kept short, limited to two concurrent instances, and use transfer notes.
+- **fact**: Headroom is disabled on specific machines due to compatibility issues. Notion, Lovable, and Figma plugins have been removed to optimize token usage. Codex project budget limit is managed at 450 USD to prevent service interruption.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6v2y9`

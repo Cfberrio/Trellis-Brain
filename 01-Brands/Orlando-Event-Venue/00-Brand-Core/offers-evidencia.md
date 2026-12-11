@@ -194,6 +194,20 @@ Use: Enter the code during checkout
   - `e1` (source_body): When a client selects the Live Workshop package, they answer a short production questionnaire before paying. The assigned producer (Pablo or Giezer) reads the answers and confirms whether we can do it and what it costs. Only applies to Live Workshop.
 - **process**: For 'Live Workshop' bookings, clients must complete a production questionnaire before payment. The assigned producer reviews the answers to confirm feasibility and pricing. Clients must check a confirmation box acknowledging that the final production price is subject to producer review.
 
+- 2026-12-11T06:39:06.097Z — `clickup:1dfqjx6y59h` (validation `282687bf-63f1-4270-971d-2667da013fde`)
+  - `e1` (source_child): the choice happens one step earlier, on our own page orlandoeventvenue.org/pay/INV-xxxx. The payer sees two buttons, "Pay by bank (ACH)" and "Pay by card", and each opens a Stripe checkout with the right fee.
+  - `e2` (source_child): In admin the invoice shows "ACH processing", not paid. No receipt goes out yet. When Stripe confirms the money (about 4 business days), it turns Paid and you get the receipt.
+  - `e3` (source_child): ACH fee is 1% now. It's a flat 1% with no cap. A $1,000 invoice paid by ACH is $1,010 (it was $1,005). Card stays at 3.75% ($1,037.50).
+- **process**: OEV lease invoices support both credit card and ACH payment methods. When creating an invoice, admins can toggle ACH on, allowing the payer to choose between card (3.75% fee) or ACH (1% fee) on the payment page. ACH payments are only marked 'paid' once Stripe confirms the funds have arrived, which takes approximately 4 business days.
+
+- 2026-12-11T06:39:56.457Z — `clickup:1dfqjx6x0vx` (validation `f7c8e1d2-9db5-4c67-871f-875b466c04b6`)
+  - `e1` (source_child): the permanent pay link is approved... Build it before Jan 2 so the Daniela auto-send goes out with a link that doesn't expire.
+  - `e2` (source_child): one automatic invoice to Daniela on the 2nd of every month, with a pay link that never expires. ... That link doesn't expire: every click opens a fresh Stripe checkout
+  - `e3` (source_child): Delete all the unpaid invoices except INV-44ADCA... Keep INV-402312 as the auto-invoice for Jan 2.
+  - `e4` (source_child): Every other unpaid FCG invoice is voided. ... INV-402312 is the Jan 2 auto-invoice.
+- **process**: Recurring lease invoices are managed via an automated schedule sent to the designated billing contact on the 2nd of each month. Payment links for these invoices are configured to be permanent (non-expiring) to allow flexibility for the payer.
+- **fact**: Billing records for recurring leases must be kept clean by voiding unpaid invoices that are superseded by new payment records or corrected billing schedules.
+
 ## Provenance
 
 - Source: `clickup_chat_thread` `8cqnrff-2077/80170035503796`
