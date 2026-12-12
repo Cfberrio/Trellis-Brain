@@ -182,6 +182,10 @@ We help corporate teams and local hosts run smooth, professional events via a fl
 - **process**: OEV communication strategy optimizes SMS costs by using plain text to minimize segments (e.g., R1 door-code text reduced to 1 segment) and automating missed-call texts to target only new leads (max 1 per 24h).
 - **fact**: The OEV communication cost optimization project reduced the average cost per booking from $1.58 to $1.45.
 
+- 2026-12-12T06:42:43.802Z — `clickup:1dfqjx6yxkn#brand=orlando_event_venue` (validation `29debec0-b4d6-414a-b3d9-188ec80a8cc1`)
+  - `e1` (source_child): Los logos de DR, OEV y CTS ya están en producción, sacados del vector del kit y nítidos.
+- **fact**: The OEV logo has been redrawn as a vector and deployed to production, replacing the previous pixelated PNGs.
+
 ## Provenance
 
 - Source: `clickup` `86e3gv11u`

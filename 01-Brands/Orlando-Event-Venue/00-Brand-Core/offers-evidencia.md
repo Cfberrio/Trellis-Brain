@@ -208,6 +208,13 @@ Use: Enter the code during checkout
 - **process**: Recurring lease invoices are managed via an automated schedule sent to the designated billing contact on the 2nd of each month. Payment links for these invoices are configured to be permanent (non-expiring) to allow flexibility for the payer.
 - **fact**: Billing records for recurring leases must be kept clean by voiding unpaid invoices that are superseded by new payment records or corrected billing schedules.
 
+- 2026-12-12T06:39:25.553Z — `clickup:1dfqjx6yzpd` (validation `a5bbe041-bd9c-4b29-8e78-6a2acf61e4eb`)
+  - `e1` (source_body): Retire every per-guest bar service package... Replace them with one flat-fee bar setup add-on... Guests may bring beer, wine or liquor. If they serve alcohol, they must book an in-house OEV bartender and pay hourly.
+  - `e2` (source_child): Bartender: $99/h paid by the guest, 2-hour minimum. Fee for alcohol without our bartender: $500.
+  - `e3` (source_child): Alcohol fee: $500.
+- **rule**: Bar service is now offered as a flat-fee setup add-on (includes cocktail tables, serving table, cooler, utensils). Per-guest bar packages are retired.
+- **rule**: Outside alcohol is permitted if the client books an in-house OEV bartender ($99/h, 2-hour minimum). Alcohol without an OEV bartender incurs a $500 fee.
+
 ## Provenance
 
 - Source: `clickup_chat_thread` `8cqnrff-2077/80170035503796`

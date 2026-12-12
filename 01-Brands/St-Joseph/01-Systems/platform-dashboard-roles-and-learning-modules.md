@@ -115,6 +115,22 @@ brand_id: "st_joseph"
 - **process**: The 'Find my leader' lookup tool (formation-foundations.lovable.app/find-my-leader) allows attendees to identify their small group, leader, and meeting place by entering their registered email or phone number. If a shared phone is used, the system requests a first name to distinguish users. The tool does not allow name-based lookups to protect privacy, and it provides a fallback message to contact staff if no match is found.
 - **process**: Group meeting locations are managed by staff or leaders in the dashboard under the 'Groups' tab by editing the group details to include a 'Meeting place' field, which then displays on the attendee's lookup page.
 
+- 2026-12-12T06:38:19.849Z — `clickup:1dfqjx6yxe2` (validation `ba6b7cda-8b2b-419d-8732-0cacdb219f5c`)
+  - `e1` (source_body): Mary corrected the office: seekers "first go through the process and then get registered"... The intake form must not say "2026-2027 OCIA form". It should just say "OCIA form". Quote: "We're shifting from the idea that OCIA opens and closes at times. OCIA is open all the time."
+  - `e2` (source_child): Sponsors must attend every scrutiny, every rite and every rehearsal. That includes this Sunday's 9 AM Rite of Entrance. Mark it clearly on each sheet wherever a sponsor is required.
+  - `e3` (source_body): Marriage and baptism checks come first... "You wouldn't have sent [them] into a path until you know that information."
+- **process**: OCIA intake follows a specific order: seekers go through the process before registration. The intake form is titled 'OCIA form' to reflect that the program is open year-round.
+- **rule**: Sponsors are required to attend every scrutiny, rite, and rehearsal. This requirement must be clearly communicated on all path-specific schedules.
+- **process**: Marriage and baptism validity checks are mandatory prerequisites before assigning a seeker to a sacramental path.
+
+- 2026-12-12T06:38:38.946Z — `clickup:1dfqjx6yapa` (validation `560226a8-1158-40c9-b50a-dd5834d80415`)
+  - `e1` (source_child): Rename "Rite of Introduction" to "Rite of Entrance" everywhere... Every rite date gets a status, Tentative or Confirmed. Tentative dates are visible to staff only. Seekers and leaders see a date only once it is Confirmed
+  - `e2` (source_child): WCO brief for every meeting. We debrief with WCO: Wins, Challenges, Opportunities. Every calendar item with people present needs one... Format: a numbered checklist, not a free-text box.
+  - `e3` (source_child): Uploads per session. Every session and every small group meeting gets two upload slots: Presenter upload: whatever was presented... Leader upload: whatever was gathered
+- **rule**: The rite formerly known as 'Rite of Introduction' is renamed 'Rite of Entrance'. Rite dates are categorized as 'Tentative' (visible to staff only) or 'Confirmed' (visible to seekers and leaders).
+- **process**: Every OCIA/Adult Formation session and small group gathering requires a 'WCO' (Wins, Challenges, Opportunities) debrief, formatted as a numbered checklist (1-10) for each section.
+- **process**: Every session and small group meeting includes two upload slots: one for the presenter (e.g., PowerPoint, PDF) and one for the leader (e.g., notes, attendance).
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`

@@ -511,6 +511,18 @@ Revenue acumulado | $65,082.45
   - `e1` (source_body): Unfortunately, the Village Park Volleyball team has been canceled this season due to low registration. We did not reach the minimum number of students needed to run the program as planned. No practices will take place, and all registered families are being fully refunded.
 - **fact**: Discipline Rift programs require a minimum number of student registrations to proceed; seasons that do not meet this threshold are canceled, and families are fully refunded.
 
+- 2026-12-12T06:37:51.288Z — `clickup:1dfqjx6yxkz` (validation `2981c776-00aa-4881-a560-7223009aa51e`)
+  - `e1` (source_body): 7 bubbles = the same 7 lines in the ☰ = 7 subpages. The same content shows up whichever one a parent uses. On the homepage a bubble scrolls to that section. From the ☰ you go to that section's own subpage. The bubbles stay stuck at the top while you scroll
+- **decision**: The disciplinerift.com website navigation will be updated to unify the top bubbles and the burger menu, ensuring both lead to the same content. The bubbles will remain stuck at the top while scrolling on both homepage and subpages.
+
+- 2026-12-12T06:38:54.607Z — `clickup:1dfqjx6yzaf` (validation `e12c68df-e4b4-4f40-a259-4dc193dac5f5`)
+  - `e1` (source_body): Oh el stripe esta conectado? No sabia hermano. Perfect
+- **fact**: Stripe is the payment processor connected to the Discipline Rift GoHighLevel (GHL) sub-account for processing parent payments.
+
+- 2026-12-12T06:41:56.202Z — `clickup:1dfqjx6yxkn#brand=discipline_rift` (validation `937b988c-e4a6-4f47-bda8-9e745539ee97`)
+  - `e1` (source_body): Every place our brands show a logo online must use the vector file from that brand's approved kit, not an old pixelated PNG. ... The kits already exist. ... Delivered in blue #0497F7, black, white, volleyball green, pickleball orange and tennis yellow, as SVG, PDF, EPS and transparent PNG.
+- **fact**: Discipline Rift brand assets (logos, favicons, link previews) must be sourced exclusively from the approved vector brand kit (SVG/PDF/EPS) to ensure sharpness and consistency. Pixelated PNGs are deprecated.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`
