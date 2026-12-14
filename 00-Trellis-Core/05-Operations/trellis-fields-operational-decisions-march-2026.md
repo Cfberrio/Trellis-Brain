@@ -7,10 +7,8 @@ brand_id: "trellis_core"
 
 ## Canonical Statement
 
-- **decision**: All primary team communication, reporting, and follow-ups must be handled directly through ClickUp to centralize and organize information.
-- **rule**: Weekly team meetings are held every Friday at 9:00 AM Colombia / 10:00 AM USA time.
 - **process**: Content planning now incorporates content pillars and 'Plexus' for better categorization.
-- **process**: Music selection is now integrated into the planning stage rather than post-production; editors should use CapCut to add songs.
+- **process**: Music selection is integrated into the planning stage; editors should use CapCut to add songs.
 - **rule**: Advertising content must maintain font consistency with brand landing pages (e.g., using Pomeli for analysis) to avoid visual disconnection.
 
 ## Evidence Log
