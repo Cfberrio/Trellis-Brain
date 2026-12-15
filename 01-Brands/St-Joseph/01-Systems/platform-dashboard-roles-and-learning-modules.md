@@ -131,6 +131,23 @@ brand_id: "st_joseph"
 - **process**: Every OCIA/Adult Formation session and small group gathering requires a 'WCO' (Wins, Challenges, Opportunities) debrief, formatted as a numbered checklist (1-10) for each section.
 - **process**: Every session and small group meeting includes two upload slots: one for the presenter (e.g., PowerPoint, PDF) and one for the leader (e.g., notes, attendance).
 
+- 2026-12-15T10:53:45.083Z — `clickup:1dfqjx6yxe2` (validation `866b9f8a-0740-4318-89d2-b5ff24af2598`)
+  - `e1` (source_body): OCIA is open all year. The intake form must not say "2026-2027 OCIA form". It should just say "OCIA form". Quote: "We're shifting from the idea that OCIA opens and closes at times. OCIA is open all the time."
+  - `e2` (source_body): Marriage and baptism checks come first. Marriage cases can take "up to like five years to complete". "You wouldn't have sent [them] into a path until you know that information."
+  - `e3` (source_child): Sponsors must attend every scrutiny, every rite and every rehearsal. That includes this Sunday's 9 AM Rite of Entrance. Mark it clearly on each sheet wherever a sponsor is required.
+  - `e4` (source_body): Mary corrected the office: seekers "first go through the process and then get registered", because the parish doesn't yet know whether they'll stay. Inquiry and the first conversation come before registration.
+- **rule**: OCIA intake forms must be titled 'OCIA form' rather than including specific years, as the program is open year-round.
+- **rule**: Marriage and baptism verification are mandatory prerequisites before a seeker can be assigned to a sacramental path.
+- **rule**: Sponsors are required to attend all rites, scrutinies, and rehearsals; this must be clearly indicated on all participant schedules.
+- **process**: Seekers must go through the inquiry and conversation process before registration, as the parish needs to determine if they will remain in the program.
+
+- 2026-12-15T10:54:08.921Z — `clickup:1dfqjx6yapa` (validation `77fb1d2e-0ccc-4d46-99ea-cf3c049588af`)
+  - `e2` (source_child): Addition 2: WCO brief for every meeting. We debrief with WCO: Wins, Challenges, Opportunities. Every calendar item with people present needs one: Every OCIA / Adult Formation session (presenters and catechists fill it in) Every small group gathering (leaders fill it in)
+  - `e5` (source_child): Rename "Rite of Introduction" to "Rite of Entrance" everywhere... Every rite date gets a status, Tentative or Confirmed. Tentative dates are visible to staff only. Seekers and leaders see a date only once it is Confirmed
+- **process**: Every OCIA/Adult Formation session and small group gathering requires a WCO (Wins, Challenges, Opportunities) debrief, formatted as a numbered checklist, to be completed by presenters or leaders.
+- **fact**: The 'Rite of Introduction' is renamed to 'Rite of Entrance' across all platform interfaces, including menus, booklets, and communications.
+- **rule**: Rite dates are categorized as 'Tentative' (visible to staff only) or 'Confirmed' (visible to seekers and leaders). Confirming a date triggers a single notification to seekers with all confirmed dates.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`
