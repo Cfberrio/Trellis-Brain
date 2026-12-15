@@ -15,6 +15,11 @@ brand_id: "trellis_core"
 - 2026-12-11T06:40:54.358Z — `clickup:1dfqjx6ypwc`
   - `e1` (source_child): Short answer: no. Grok Bot can't safely read and answer your WhatsApp. The only way to do it is a tool WhatsApp doesn't allow, and WhatsApp can shut down your number for using it. I recommend we don't connect it.
 
+- 2026-12-15T10:55:54.148Z — `clickup:1dfqjx6ypwc` (validation `b29c2990-fa33-4f4b-b8cc-03d60e32a822`)
+  - `e1` (source_child): Short answer: no. Grok Bot can't safely read and answer your WhatsApp. The only way to do it is a tool WhatsApp doesn't allow, and WhatsApp can shut down your number for using it. I recommend we don't connect it.
+  - `e2` (source_child): Approved. We don't connect Grok Bot to my WhatsApp. Not worth the ban risk.
+- **decision**: Grok Bot must not be connected to personal WhatsApp accounts due to the high risk of permanent number bans from WhatsApp's terms of service and significant data security risks.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6ypwc`

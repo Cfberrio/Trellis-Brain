@@ -319,6 +319,11 @@ brand_id: "discipline_rift"
   - `e1` (source_body): Discipline Rift: confirming that Windermere flag football stays on FRIDAYS, 3:15 to 4:15 PM at the pavilion. We looked at moving to Thursdays and the school was not able to accommodate us, so nothing changes. Same day, time, place and coach.
 - **fact**: Discipline Rift maintains consistent practice schedules (day, time, location) for on-campus seasons, communicating changes directly to parents when school facility availability requires adjustments.
 
+- 2026-12-15T10:55:16.357Z — `clickup:1dfqjx6yww9` (validation `3a6cd0b9-a5c3-44cd-8d64-72a8562ed53f`)
+  - `e1` (source_child): I used the dashboard's normal manual enroll (Add to Team). So Matine shows on the roster and in the coach view, and gets the same reminders as any paid kid.
+  - `e2` (source_child): Approved. Follow up on INV-000010 ($133.44) on Dec 17 if it's still unpaid.
+- **fact**: Discipline Rift supports manual enrollment and invoicing for parents who wish to avoid creating an account, maintaining the brand's 'low-friction' promise for logistics-sensitive parents.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3m7j`

@@ -91,6 +91,12 @@ brand_id: "discipline_rift"
   - `e3` (source_child): Don't refund or cancel any invites until then.
 - **decision**: When removing a team from the registration site, existing enrollments and payments must be preserved (do not refund or cancel without explicit authorization). The team should be hidden from new signups rather than deleted to maintain historical data and existing calendar/email workflows for current participants.
 
+- 2026-12-15T10:57:06.443Z — `clickup:1dfqjx6yp47` (validation `7fad07db-f213-4c15-8d34-09dc776bd4a7`)
+  - `e1` (source_body): Before removing, check whether anyone is enrolled or paid in the 3 teams. If yes, stop and post names + amounts. Don't refund or cancel without Luis. Remove from registration, keep history. Deactivate/hide so past data and payments stay.
+  - `e2` (source_child): Two of the removed teams already had paid families, so I hid them from new signups and left those kids, payments and calendar invites as they are.
+  - `e3` (source_child): Don't refund or cancel any invites until then.
+- **decision**: When removing a team from the registration site, existing enrollments and payments must be preserved (do not refund or cancel without explicit authorization). The team should be hidden from new signups rather than deleted to maintain historical data and existing calendar/email workflows for current participants.
+
 ## Provenance
 
 - Source: `clickup` `86e3fen3x`

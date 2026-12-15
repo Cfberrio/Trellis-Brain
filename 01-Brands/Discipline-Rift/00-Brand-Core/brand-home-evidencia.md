@@ -523,6 +523,11 @@ Revenue acumulado | $65,082.45
   - `e1` (source_body): Every place our brands show a logo online must use the vector file from that brand's approved kit, not an old pixelated PNG. ... The kits already exist. ... Delivered in blue #0497F7, black, white, volleyball green, pickleball orange and tennis yellow, as SVG, PDF, EPS and transparent PNG.
 - **fact**: Discipline Rift brand assets (logos, favicons, link previews) must be sourced exclusively from the approved vector brand kit (SVG/PDF/EPS) to ensure sharpness and consistency. Pixelated PNGs are deprecated.
 
+- 2026-12-15T10:54:36.554Z — `clickup:1dfqjx6yzaf` (validation `cfedb8d0-0d8d-46e6-ac6f-fc7e50fbbe49`)
+  - `e1` (source_child): Oh el stripe esta conectado?
+  - `e2` (source_child): No sabia hermano. Perfect
+- **fact**: The Discipline Rift GoHighLevel (GHL) sub-account is connected to Stripe for payment processing and payouts.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`

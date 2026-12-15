@@ -148,6 +148,11 @@ brand_id: "st_joseph"
 - **fact**: The 'Rite of Introduction' is renamed to 'Rite of Entrance' across all platform interfaces, including menus, booklets, and communications.
 - **rule**: Rite dates are categorized as 'Tentative' (visible to staff only) or 'Confirmed' (visible to seekers and leaders). Confirming a date triggers a single notification to seekers with all confirmed dates.
 
+- 2026-12-15T10:58:53.649Z — `clickup_chat_thread:8cqnrff-2077/80170061078228` (validation `b1ea0e34-47fc-47d2-bd25-770000285b7b`)
+  - `e1` (source_child): Por ahora, los líderes podrán editar la información de las personas, pero solo admin podrá asignar o editar el path en el sistema. ... Acordaron usar Excel provisionalmente
+- **rule**: Platform permissions: Leaders are authorized to edit participant information, but path assignment and editing remain restricted to Admin.
+- **process**: Data management: Excel is used provisionally for managing and auditing participant data while system features are being finalized.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`

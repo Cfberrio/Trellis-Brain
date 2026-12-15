@@ -20,6 +20,16 @@ brand_id: "trellis_core"
   - `e5` (source_child): Trellis is listed as TRELLIS GROUP SAS, the Colombian company, using the Cámara de Comercio certificate and the incorporation papers from the folder you sent (matrícula 925.920, registered 10/21/2025).
   - `e6` (source_child): Page 05 says the US entity comes next fiscal year.
 
+- 2026-12-15T10:56:29.842Z — `clickup:1dfqjx6yaj5` (validation `a9793a76-412b-40f6-adbf-9a662f13f9f8`)
+  - `e1` (source_child): Legal entity file is built. I pulled everything from Sunbiz, and the DUNS numbers from D&B, on 12/7. Document: Drive folder "LEGAL — Entity File (restringido)" ... EINs are only in the docs, not here.
+  - `e2` (source_child): The legal entity file is now in ClickUp too: Doc "LEGAL — Entity File (empresas operativas)" ... The ClickUp version has no EINs. Those stay only in the restricted Drive folder, per rule 3.
+  - `e3` (source_body): Keep EINs out of ClickUp comments and chat. Store the document in a restricted place (Trellis Drive, a legal folder with access limited to Luis and Cris) and link to it.
+  - `e4` (source_child): Trellis is incorporated in Colombia only. It is not incorporated in the US yet; that happens next fiscal year.
+  - `e5` (source_child): Trellis is listed as TRELLIS GROUP SAS, the Colombian company, using the Cámara de Comercio certificate and the incorporation papers from the folder you sent (matrícula 925.920, registered 10/21/2025).
+  - `e6` (source_child): Page 05 says the US entity comes next fiscal year.
+- **fact**: Trellis operates as TRELLIS GROUP SAS (Colombia), registered 10/21/2025 (matrícula 925.920). US entity incorporation is pending for the next fiscal year.
+- **process**: Legal entity data must be maintained in a centralized, restricted-access document (Drive folder 'LEGAL — Entity File (restringido)') with a non-sensitive index in ClickUp. EINs and sensitive identifiers must never be stored in ClickUp or chat.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6yaj5`
