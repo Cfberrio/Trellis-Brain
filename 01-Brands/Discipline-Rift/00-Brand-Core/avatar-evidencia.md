@@ -324,6 +324,14 @@ brand_id: "discipline_rift"
   - `e2` (source_child): Approved. Follow up on INV-000010 ($133.44) on Dec 17 if it's still unpaid.
 - **fact**: Discipline Rift supports manual enrollment and invoicing for parents who wish to avoid creating an account, maintaining the brand's 'low-friction' promise for logistics-sensitive parents.
 
+- 2026-12-16T22:04:19.200Z — `clickup_chat_thread:8cqnrff-9037/80170046482092` (validation `925f5d8a-d652-4635-9b13-40c0a4add2aa`)
+  - `e1` (source_child): Hi Thais! This is Discipline Rift. We saw you registered Alice for Volleyball at Hamlin Winter 2026, which starts Wednesday, October 28. Just checking: would you like Alice to start TODAY with the current Fall season instead?
+- **fact**: DR uses direct, personalized outreach to parents who have registered for future seasons, inviting them to start early in the current season to reduce friction and increase participation.
+
+- 2026-12-16T22:05:13.003Z — `clickup_chat_thread:8cqnrff-9037/80170045859204` (validation `db0e4ba2-fc0d-45a9-b3eb-c761b841101c`)
+  - `e1` (source_child): Observación de prácticas por padres: acceso prohibido a la escuela; se permitió mirar desde la cerca cumpliendo requisitos del distrito, manteniendo la práctica como “cerrada” en la cancha.
+- **rule**: Parent observation of practices is restricted: parents are not permitted on the court or school grounds during practice, but may observe from the fence line if they comply with district requirements.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3m7j`
