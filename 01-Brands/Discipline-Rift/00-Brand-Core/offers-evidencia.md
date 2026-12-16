@@ -102,6 +102,10 @@ brand_id: "discipline_rift"
   - `1600600000087949` (source_child): Mondays 3:15-4:15 PM, kids meet at the cafeteria at 2:45. Coach is Pamela Mejia (Mela). $129 per season, 20 spots, all grades.
 - **fact**: Discipline Rift operationalizes school-based sports seasons by maintaining a clear, standardized registration process that includes automated calendar syncing, fixed seasonal pricing ($129), and defined dismissal flows, ensuring the program remains a 'low-lift' partner for schools.
 
+- 2026-12-16T21:53:00.246Z — `clickup_chat_thread:8cqnrff-9037/80170061263368` (validation `25716c71-df15-45ed-a305-262630f889f1`)
+  - `e1` (source_body): Registration is open for Independence Elementary, Early Spring... Volleyball, Tuesdays 3:15–4:15 PM, Jan 26 – Mar 2, $129, 20 spots.
+- **fact**: Independence Elementary is confirmed as an active location for the Early Spring season (Volleyball, Tuesdays 3:15–4:15 PM, Jan 26 – Mar 2) at the standard $129 price point.
+
 ## Provenance
 
 - Source: `clickup` `86e3fen3x`
