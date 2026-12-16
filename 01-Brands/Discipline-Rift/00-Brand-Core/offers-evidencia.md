@@ -97,6 +97,11 @@ brand_id: "discipline_rift"
   - `e3` (source_child): Don't refund or cancel any invites until then.
 - **decision**: When removing a team from the registration site, existing enrollments and payments must be preserved (do not refund or cancel without explicit authorization). The team should be hidden from new signups rather than deleted to maintain historical data and existing calendar/email workflows for current participants.
 
+- 2026-12-16T21:48:04.623Z — `clickup:1dfqjx6zbhp` (validation `ef366cf7-1116-43cd-8ff6-48c428d7295d`)
+  - `1600600000087067` (source_child): Vista Lakes volleyball Spring S3 is open for registration... $129 per season, 20 spots. Same setup as Andover and Deerwood. Calendar invites go out automatically after booking
+  - `1600600000087949` (source_child): Mondays 3:15-4:15 PM, kids meet at the cafeteria at 2:45. Coach is Pamela Mejia (Mela). $129 per season, 20 spots, all grades.
+- **fact**: Discipline Rift operationalizes school-based sports seasons by maintaining a clear, standardized registration process that includes automated calendar syncing, fixed seasonal pricing ($129), and defined dismissal flows, ensuring the program remains a 'low-lift' partner for schools.
+
 ## Provenance
 
 - Source: `clickup` `86e3fen3x`
