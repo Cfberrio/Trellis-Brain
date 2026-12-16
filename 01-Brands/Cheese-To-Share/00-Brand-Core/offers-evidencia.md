@@ -80,6 +80,11 @@ brand_id: "cheese_to_share"
   - `e1` (source_body): Catering starts at $25 per person, with setup options starting at $300. ... Basic setups start at $300, premium themed setups at $600 ... To reserve your date, it’s 50% upfront and the remaining balance 24 hours before the event. ... We require one week advance notice to prepare everything fresh.
 - **fact**: Catering services are marketed with a base price of $25 per person, with setup options starting at $300 and premium themed setups at $600. Booking requires a 50% deposit with the balance due 24 hours before the event, and a one-week notice is requested for fresh preparation.
 
+- 2026-12-16T21:57:45.484Z — `clickup:1dfqjx6zcmn` (validation `cf45e9db-5796-4a77-b17b-1b2b0b83be76`)
+  - `e1` (source_body): Five bubbles at the top of every page: Menu, Catering, Visit us, Our story, Contact. One button, "Order now". It asks if you want the menu (Uber Eats, DoorDash, pickup) or catering.
+  - `e2` (source_body): Take out the "Order catering" button and keep only "Order now"... Apply it everywhere the two appear together, including the iPhone bottom bar.
+- **decision**: The CTS website layout is standardized to the DR/OEV formula: logo top-left, 'Order now' button top-right, and 5 navigation bubbles (Menu, Catering, Visit us, Our story, Contact) stuck under the header. The 'Order now' button is the single entry point for both daily menu orders and catering inquiries.
+
 ## Provenance
 
 - Source: `clickup_doc_page` `8cqnrff-11017/8cqnrff-16497`

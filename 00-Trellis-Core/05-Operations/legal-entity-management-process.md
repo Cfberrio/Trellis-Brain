@@ -30,6 +30,10 @@ brand_id: "trellis_core"
 - **fact**: Trellis operates as TRELLIS GROUP SAS (Colombia), registered 10/21/2025 (matrícula 925.920). US entity incorporation is pending for the next fiscal year.
 - **process**: Legal entity data must be maintained in a centralized, restricted-access document (Drive folder 'LEGAL — Entity File (restringido)') with a non-sensitive index in ClickUp. EINs and sensitive identifiers must never be stored in ClickUp or chat.
 
+- 2026-12-16T21:56:19.338Z — `clickup:1dfqjx6yaj5` (validation `9fedfc0b-db11-4a2d-89a3-d7f90613789c`)
+  - `e1` (source_body): Trellis is listed as TRELLIS GROUP SAS, the Colombian company, using the Cámara de Comercio certificate and the incorporation papers from the folder you sent (matrícula 925.920, registered 10/21/2025). Page 05 says the US entity comes next fiscal year.
+- **fact**: Trellis operates as TRELLIS GROUP SAS (Colombia), registered 10/21/2025 (matrícula 925.920). US entity incorporation is pending for the next fiscal year.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6yaj5`

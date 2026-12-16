@@ -186,6 +186,11 @@ We help corporate teams and local hosts run smooth, professional events via a fl
   - `e1` (source_child): Los logos de DR, OEV y CTS ya están en producción, sacados del vector del kit y nítidos.
 - **fact**: The OEV logo has been redrawn as a vector and deployed to production, replacing the previous pixelated PNGs.
 
+- 2026-12-16T22:00:39.638Z — `clickup_doc_page:8cqnrff-28957/8cqnrff-42857#brand=orlando_event_venue` (validation `708c3f82-f6ac-447a-a780-0c780878de0a`)
+  - `e1` (source_body): Separar el código del panel admin y staff del homepage (carga bajo demanda)... de 9,2 s el 10 dic a 6,0 s el 15 dic... Crear /sitemap.xml y apuntarlo en robots.txt... Título: 'Orlando Event Venue: Affordable Event Space, Bring Any Caterer'
+- **fact**: OEV optimized website performance by separating admin/staff code from the homepage, reducing load time from 9.2s to 6.0s on mobile, and implemented a sitemap and robots.txt configuration to improve search engine indexing.
+- **fact**: OEV updated its SEO strategy to target high-conversion keywords like 'orlando event venue' and 'affordable event space' through optimized H1s, titles, and meta descriptions.
+
 ## Provenance
 
 - Source: `clickup` `86e3gv11u`

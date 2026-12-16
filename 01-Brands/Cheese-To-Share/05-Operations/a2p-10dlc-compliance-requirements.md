@@ -18,6 +18,10 @@ brand_id: "cheese_to_share"
   - `e1` (source_child): Site: all 6 blockers fixed and live. GHL account: 2 of 3 fixed today... Two separate SMS checkboxes (booking / offers), unchecked by default and optional, on /contact and /catering/order... /privacy has an SMS section; /sms-terms is live; footer links to both... Consent copy matches the submission package word for word
 - **rule**: A2P 10DLC compliance requires: 1) Live Privacy Policy and Terms pages; 2) SMS consent checkboxes must be optional, unchecked by default, and not triggered by 'Accept all' buttons; 3) SMS consent must be present on all phone-collection forms (contact, catering/booking); 4) Website phone numbers must match the registered sending number; 5) Consent copy must match the submission package word-for-word.
 
+- 2026-12-16T21:54:45.176Z — `clickup:86e3xz51y` (validation `1eb5de59-296a-4324-ad90-48c22ec3a2fc`)
+  - `e1` (source_child): GHL confirmed in writing today that our campaign costs $1.50 a month. The total is what you already approved: $22.50 one time + $1.50 a month.
+- **rule**: A2P 10DLC registration for Cheese To Share is categorized as Low Volume Standard (Brand) and Low Volume Mixed (Campaign), with costs of $22.50 one-time and $1.50/month respectively.
+
 ## Provenance
 
 - Source: `clickup` `86e3xz51y`

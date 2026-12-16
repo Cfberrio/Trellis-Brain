@@ -528,6 +528,15 @@ Revenue acumulado | $65,082.45
   - `e2` (source_child): No sabia hermano. Perfect
 - **fact**: The Discipline Rift GoHighLevel (GHL) sub-account is connected to Stripe for payment processing and payouts.
 
+- 2026-12-16T22:01:57.669Z — `clickup_doc_page:8cqnrff-28957/8cqnrff-42857#brand=discipline_rift` (validation `1021b724-c9b6-4b17-afd7-4e3413a0f6c7`)
+  - `e1` (source_body): DR ([disciplinerift.com](http://disciplinerift.com)) ... Canonical, og:url, robots y sitemap al dominio sin www ... Crear el perfil de Google. Reclamé la ficha vieja 'DR Volleyball Club' ... Página por colegio, piloto de 5
+- **fact**: Discipline Rift has implemented a new SEO strategy including canonicalization to non-www domains, sitemap updates, and the creation of school-specific landing pages for a 5-school pilot program.
+- **fact**: Discipline Rift has established a Google Business Profile under the 'After school program' category to improve local search visibility.
+
+- 2026-12-16T22:03:33.217Z — `clickup_chat_thread:8cqnrff-9037/80170046758873` (validation `a2f3722f-4015-437e-afcc-7c3f1408677a`)
+  - `e1` (source_child): Mantemento de identidades separadas para pais e coaches: prohibido compartir o mesmo email/OTP para evitar cruces de roles e exposición de datos.
+- **rule**: Maintain separate identities for parents and coaches: sharing the same email or OTP is prohibited to prevent role crossing and data exposure.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`

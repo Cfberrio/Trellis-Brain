@@ -153,6 +153,22 @@ brand_id: "st_joseph"
 - **rule**: Platform permissions: Leaders are authorized to edit participant information, but path assignment and editing remain restricted to Admin.
 - **process**: Data management: Excel is used provisionally for managing and auditing participant data while system features are being finalized.
 
+- 2026-12-16T21:54:29.366Z — `clickup:1dfqjx6yapa` (validation `96673408-e4fc-4d0f-bc98-12fa54cc29c7`)
+  - `e1` (source_child): Rename "Rite of Introduction" to "Rite of Entrance" everywhere: menu, booklets, readiness screens and emails. ... Every screen that said Initiation team now says Welcome team, and Initiation person now says Welcome volunteer.
+  - `e2` (source_child): Addition 2: WCO brief for every meeting. We debrief with WCO: Wins, Challenges, Opportunities. Every calendar item with people present needs one: Every OCIA / Adult Formation session ... Every small group gathering ... Format: a numbered checklist, not a free-text box.
+  - `e3` (source_child): Attendance rule: every formation class counts as attendance: OCIA, English Adult Formation, Spanish formation, any formative class. If they scan their QR code and get checked in, it counts.
+- **rule**: Terminology: Use 'Rite of Entrance' instead of 'Rite of Introduction'. Use 'Welcome team' instead of 'Initiation team' and 'Welcome volunteer' instead of 'Initiation person'.
+- **process**: WCO Debrief: Every OCIA/Adult Formation session and small group gathering requires a WCO (Wins, Challenges, Opportunities) debrief. Presenters and leaders must fill this out as a numbered checklist (1-10) for each category.
+- **rule**: Attendance: Every formation class (OCIA, English/Spanish Adult Formation) counts as attendance if the seeker scans their QR code.
+
+- 2026-12-16T21:58:20.265Z — `clickup_doc_page:8cqnrff-28997/8cqnrff-42917` (validation `553005f6-4b57-40bd-a58b-884f609acda5`)
+  - `e1` (source_body): New registered, cuando se registren el primer paso sería tener una reunión con ellos... pasarían de registered a otro grupo que está aquí: attending... el próximo sería concern... El próximo sería On a path... El último sería, Approved... Y el último sería Received sacraments.
+  - `e2` (source_body): on track, not ready, follow up needed. Y cada persona que esté en ese track, eh, y su líder como tal va a poder ver que esa persona está asignada a un path como tal, pero todavía necesita follow up
+  - `e3` (source_body): Adult Formation, donde dice otros grupos... Todos estos otros grupos los podemos borrar: Cornerstone, Emaús, High High School, etcétera, podemos borrar todos estos grupos... sacramentos. Em, Sacraments, el grupo de sacramentos es como que ya tiene su, su visualización completa
+- **process**: The onboarding process for new participants is defined as: Registered -> Welcome Meeting -> Attending Classes -> Concern (optional flag) -> On a Path -> Approved -> Received Sacraments.
+- **rule**: Sacramental path statuses are defined as: 'Not ready', 'On track', and 'Follow up needed'.
+- **fact**: The dashboard structure for groups is reorganized under 'Sacraments', with 'Adult Formation' as the primary group category. Other legacy groups like Cornerstone, Emaús, and Bible Study are to be removed.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`

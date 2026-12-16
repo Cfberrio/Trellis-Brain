@@ -46,6 +46,10 @@ brand_id: "discipline_rift"
   - `e3` (source_child): From then on, whenever we change that team's schedule, their calendar fixes itself. Nobody on our side has to do anything extra.
 - **decision**: Discipline Rift will use calendar invites (organized by DR) for parents to sync season schedules, enabling real-time updates, automatic deletion of cancelled practices, and duplicate prevention.
 
+- 2026-12-16T21:55:22.581Z — `clickup:1dfqjx6zcxm` (validation `319756f6-96ca-47cb-a954-65333708bd0b`)
+  - `e1` (source_body): This week is already the MAKE UP WEEK in the schedule, so there is no extra week to add. We give a credit toward next season instead. ... Code STORM14 does not exist yet. Create it first. ... Value = the cost of one practice (season price ÷ number of practices, from Wedgefield registration).
+- **process**: In the event of a weather-related practice cancellation, the brand issues a credit for the missed session toward the next season using a specific coupon code, rather than offering refunds or attempting to add makeup sessions when the schedule does not permit.
+
 ## Provenance
 
 - Source: `clickup_doc_page` `8cqnrff-16057/8cqnrff-18597`
