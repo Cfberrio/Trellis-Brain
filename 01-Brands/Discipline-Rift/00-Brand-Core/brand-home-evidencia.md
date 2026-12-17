@@ -545,6 +545,18 @@ Revenue acumulado | $65,082.45
 - **process**: The DR season schedule (Drive file) is the sole source of truth for all team assignments, dates, and times. Any changes to the dashboard or app must be verified against this file and confirmed by the founder before application.
 - **process**: Parent communication for schedule changes (e.g., make-ups) follows a strict protocol: use GHL for SMS reminders to paid families only, avoid redundant emails if a system-wide notification has already been sent, and monitor for parent replies.
 
+- 2026-12-17T18:38:02.879Z — `clickup:1dfqjx6yvnb#brand=discipline_rift` (validation `3a6661f1-8919-47f6-9e1d-1fe0033ec1de`)
+  - `e1` (source_body): DR: Títulos nuevos, una sola dirección web para Google, el perfil de Google creado y las páginas de los 5 colegios del piloto
+- **fact**: Discipline Rift has established a Google Business Profile and launched a pilot program of school-specific landing pages to improve local SEO visibility.
+
+- 2026-12-17T18:38:33.033Z — `clickup:1dfqjx6yxkn#brand=discipline_rift` (validation `d0e5c6dd-cfc2-4450-b0b0-0349a5bc926d`)
+  - `e1` (source_body): Every place our brands show a logo online must use the vector file from that brand's approved kit, not an old pixelated PNG.
+  - `e2` (source_child): Los logos de DR, OEV y CTS ya están en producción, sacados del vector del kit y nítidos.
+  - `e3` (source_child): los 12 emails de GHL de DR ya tienen el logo vectorizado del kit, arriba y abajo. También se lo puse a los 28 emails que viven dentro de los workflows, así que son 40 en total.
+  - `e4` (source_child): Approved: the logo (images 1 to 3) and the thin dark outline on the white footer logo for dark mode (image 4). Go ahead with the one file for all 40 emails.
+  - `e5` (source_child): Logo blanco del footer con el borde oscuro fino que aprobaste. Es un solo archivo que usan los 40 correos, así que cambió en todos a la vez sin tocar cada correo.
+- **fact**: Discipline Rift enforces a strict visual identity standard requiring all public-facing assets (web, app, email, link previews) to use vectorized files from the approved brand kit, replacing all legacy pixelated PNGs.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`

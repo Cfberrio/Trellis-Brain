@@ -201,6 +201,10 @@ We help corporate teams and local hosts run smooth, professional events via a fl
 - **process**: The missed-call text automation is restricted to new leads only, with a limit of one text per 24 hours, and is managed exclusively via a GHL workflow to prevent duplicate sends.
 - **process**: A failed-SMS alert system checks GHL every 15 minutes for undelivered texts and notifies the office inbox.
 
+- 2026-12-17T18:39:57.944Z — `clickup:1dfqjx6yxkn#brand=orlando_event_venue` (validation `948c9af8-a0d3-40f0-b0a0-a1dec36703a2`)
+  - `e1` (source_child): Los logos de DR, OEV y CTS ya están en producción, sacados del vector del kit y nítidos.
+- **fact**: The OEV logo vector redraw has been delivered and implemented on the OEV website, replacing pixelated PNGs with sharp, vectorized brand-kit assets.
+
 ## Provenance
 
 - Source: `clickup` `86e3gv11u`

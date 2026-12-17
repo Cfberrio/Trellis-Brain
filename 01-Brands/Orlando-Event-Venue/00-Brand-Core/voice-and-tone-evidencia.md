@@ -25,6 +25,12 @@ brand_id: "orlando_event_venue"
   - `e1` (source_child): Elioses now has Saturday, Jan 30, Passion moved to Saturday, Feb 6, and Nykeema's Peerspace booking is cancelled. Our system, GHL and the staff Google calendar all match.
 - **fact**: OEV manages scheduling conflicts by prioritizing existing confirmed bookings and offering alternative dates to displaced clients, maintaining a professional and transparent communication style.
 
+- 2026-12-17T18:37:03.474Z — `clickup:1dfqjx6yvnb#brand=orlando_event_venue` (validation `43476924-4553-4271-826d-c91ac04641ce`)
+  - `e1` (source_child): Cuando alguien escribe 'orlando event venue' en Google, Google busca páginas que digan eso mismo. Nuestros sitios decían frases bonitas que nadie busca. Lo que hice fue averiguar qué escribe la gente, poner esas palabras en los sitios
+  - `e2` (source_child): OEV El sitio tiene los títulos y textos con las palabras que la gente busca... y el home en celular bajó de 9,2 segundos el 10 de diciembre a 1,4 hoy
+- **fact**: OEV SEO strategy is built on keyword-heavy content (titles, H1s, meta descriptions, and Google profile) targeting specific customer search terms like 'orlando event venue' and 'event space orlando'.
+- **fact**: OEV technical SEO improvements included optimizing mobile load time from 9.2 seconds to 1.4 seconds.
+
 ## Provenance
 
 - Source: `clickup` `86e3adwe7`
