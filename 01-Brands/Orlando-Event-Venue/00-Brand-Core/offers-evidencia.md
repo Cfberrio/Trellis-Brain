@@ -215,6 +215,10 @@ Use: Enter the code during checkout
 - **rule**: Bar service is now offered as a flat-fee setup add-on (includes cocktail tables, serving table, cooler, utensils). Per-guest bar packages are retired.
 - **rule**: Outside alcohol is permitted if the client books an in-house OEV bartender ($99/h, 2-hour minimum). Alcohol without an OEV bartender incurs a $500 fee.
 
+- 2026-12-17T03:19:58.522Z — `clickup:1dfqjx70amn` (validation `1c733a6d-2f83-4928-90fa-01030863e474`)
+  - `e1` (source_body): US credit or debit card 3.75% = $38.63 2.9% + $0.30 = $31.29 Bank transfer (ACH) 1% = $10.30 $5.00
+- **fact**: Orlando Event Venue's payment processing costs via Stripe are 2.9% + $0.30 for US credit/debit cards and $5.00 flat for bank transfers (ACH).
+
 ## Provenance
 
 - Source: `clickup_chat_thread` `8cqnrff-2077/80170035503796`
