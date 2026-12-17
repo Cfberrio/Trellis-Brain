@@ -537,6 +537,14 @@ Revenue acumulado | $65,082.45
   - `e1` (source_child): Mantemento de identidades separadas para pais e coaches: prohibido compartir o mesmo email/OTP para evitar cruces de roles e exposición de datos.
 - **rule**: Maintain separate identities for parents and coaches: sharing the same email or OTP is prohibited to prevent role crossing and data exposure.
 
+- 2026-12-17T18:30:37.400Z — `clickup:1dfqjx6zcu1` (validation `076bb801-b586-43cc-93bf-922d16fb90b7`)
+  - `1600600000088209` (source_child): Source compared: 26-27 DR SEASON SCHEDULE.xlsx on Drive... Every practice date from today on: 734 sheet rows checked against 81 live teams, by date, time, day, head coach and assistant.
+  - `1600600000097929` (source_child): I compared every practice from today on in the Drive file (WINTER, SPRING and LATE SPRING tabs) with the live data the dashboard and app read: school, sport, day, date, time, head coach and assistant.
+  - `1600600000096740` (source_child): Please text the families from GHL before 1:00 PM today. Text only the 9 paid families, not the refunded one... Don't send another email. A reminder email already went out
+  - `1600600000096849` (source_child): the Blankner make-up texts are done. All 9 paid families got the text at 10:46 AM, and GHL shows all 9 delivered, none failed. The refunded family was left out, and I sent no extra email.
+- **process**: The DR season schedule (Drive file) is the sole source of truth for all team assignments, dates, and times. Any changes to the dashboard or app must be verified against this file and confirmed by the founder before application.
+- **process**: Parent communication for schedule changes (e.g., make-ups) follows a strict protocol: use GHL for SMS reminders to paid families only, avoid redundant emails if a system-wide notification has already been sent, and monitor for parent replies.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3mwu`

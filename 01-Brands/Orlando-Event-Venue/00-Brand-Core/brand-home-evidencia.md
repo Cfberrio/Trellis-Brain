@@ -191,6 +191,16 @@ We help corporate teams and local hosts run smooth, professional events via a fl
 - **fact**: OEV optimized website performance by separating admin/staff code from the homepage, reducing load time from 9.2s to 6.0s on mobile, and implemented a sitemap and robots.txt configuration to improve search engine indexing.
 - **fact**: OEV updated its SEO strategy to target high-conversion keywords like 'orlando event venue' and 'affordable event space' through optimized H1s, titles, and meta descriptions.
 
+- 2026-12-17T18:32:54.657Z — `clickup:1dfqjx6x6zd` (validation `a6ecdae5-883e-4305-9be7-88e5c72685fb`)
+  - `e1` (source_child): $17.36 / $1.58 is November's real mix. ... After the changes: $15.90/mo = $1.45 per booking.
+  - `e2` (source_child): Approved. Good cut: $1.58 to $1.45 per booking.
+  - `e3` (source_child): The missed-call text now goes only to new leads, at most once every 24 hours
+  - `e4` (source_child): The built-in text is off, and it stayed off after reloading the page. The workflow is the only automation sending this text now.
+  - `e5` (source_child): Failed-SMS alert: how it works. Every 15 minutes the system checks GHL for texts marked failed or undelivered in the last 3 hours. New failures go to the office inbox
+- **fact**: OEV implemented communication cost-saving measures (C1-C3) in December 2026, reducing the average cost per booking from $1.58 to $1.45.
+- **process**: The missed-call text automation is restricted to new leads only, with a limit of one text per 24 hours, and is managed exclusively via a GHL workflow to prevent duplicate sends.
+- **process**: A failed-SMS alert system checks GHL every 15 minutes for undelivered texts and notifies the office inbox.
+
 ## Provenance
 
 - Source: `clickup` `86e3gv11u`

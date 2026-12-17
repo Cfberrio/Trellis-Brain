@@ -219,6 +219,15 @@ Use: Enter the code during checkout
   - `e1` (source_body): US credit or debit card 3.75% = $38.63 2.9% + $0.30 = $31.29 Bank transfer (ACH) 1% = $10.30 $5.00
 - **fact**: Orlando Event Venue's payment processing costs via Stripe are 2.9% + $0.30 for US credit/debit cards and $5.00 flat for bank transfers (ACH).
 
+- 2026-12-17T18:29:13.654Z — `clickup:1dfqjx6yzpd` (validation `aa5d1c7f-2b26-4067-b891-d6437436ba90`)
+  - `e1` (source_body): Retire every per-guest bar service package... Replace them with one flat-fee bar setup add-on... Guests may bring beer, wine or liquor. If they serve alcohol, they must book an in-house OEV bartender and pay hourly.
+  - `e2` (source_child): Bartender: $99/h paid by the guest, 2-hour minimum.
+- **rule**: OEV has retired per-guest bar service packages. The new policy requires a flat-fee Bar Setup add-on and mandatory hourly bartender service ($99/h, 2-hour minimum) for any event where alcohol is served. Outside alcohol is permitted only with an OEV bartender on-site.
+
+- 2026-12-17T18:31:38.489Z — `clickup:1dfqjx70map` (validation `c9fbb7ff-d8eb-4b9c-a451-37ba37cbb139`)
+  - `e1` (source_body): Price set by Luis on Dec 16: $75 per hour. This is the final rate, with no extra 25% off. It replaces the "$140/hr plus a 25% discount" we wrote in the chat. The $99 cleaning fee from the chat stays the same. ... Enter the prices by hand. The website rates are $139/hr and a $199 cleaning fee.
+- **fact**: Custom pricing for returning clients is determined by management and applied manually in the booking system, bypassing standard website rates.
+
 ## Provenance
 
 - Source: `clickup_chat_thread` `8cqnrff-2077/80170035503796`

@@ -16,6 +16,15 @@ brand_id: "orlando_event_venue"
   - `e1` (source_body): New photos go first. This is non-negotiable unless the old Welcome Area and similar shots get properly updated too. Structure the tour strategically. Think about what a potential event host wants to see first: the best-looking, most impressive angles should lead.
   - `e2` (source_child): Ahora abre con 'Event Space · Full Room' y las 5 vistas del salón van primero; entrada y welcome después; cocina, storage, baños y exterior (sin renovar) al final. El carrusel 'Take a look around' usa el mismo orden.
 
+- 2026-12-17T18:34:44.579Z — `clickup:1dfqjx6yh3p` (validation `2593818f-bbf1-4f52-a3a1-866b02506344`)
+  - `e1` (source_child): Switch to the 102-character version so it stays 1 segment even with the STOP line: "Hi, it's Luis. Sorry I missed your call. What's your event date? Info and tours: orlandoeventvenue.org"
+  - `e2` (source_child): The missed-call text now sends people to the homepage, and it's live... The workflow "OEV - Missed Call Text (new leads, 1 per 24h)" sends this text once.
+- **decision**: The automated missed-call SMS for new leads is configured to direct callers to the main website (orlandoeventvenue.org) to provide information and tour options, rather than the direct booking page.
+
+- 2026-12-17T18:35:28.483Z — `clickup:1dfqjx6zh29` (validation `4eb45902-5264-48de-99b0-deccff56706b`)
+  - `e1` (source_child): Elioses now has Saturday, Jan 30, Passion moved to Saturday, Feb 6, and Nykeema's Peerspace booking is cancelled. Our system, GHL and the staff Google calendar all match.
+- **fact**: OEV manages scheduling conflicts by prioritizing existing confirmed bookings and offering alternative dates to displaced clients, maintaining a professional and transparent communication style.
+
 ## Provenance
 
 - Source: `clickup` `86e3adwe7`

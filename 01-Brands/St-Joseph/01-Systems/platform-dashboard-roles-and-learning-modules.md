@@ -169,6 +169,19 @@ brand_id: "st_joseph"
 - **rule**: Sacramental path statuses are defined as: 'Not ready', 'On track', and 'Follow up needed'.
 - **fact**: The dashboard structure for groups is reorganized under 'Sacraments', with 'Adult Formation' as the primary group category. Other legacy groups like Cornerstone, Emaús, and Bible Study are to be removed.
 
+- 2026-12-17T18:32:11.971Z — `clickup:1dfqjx6zckv` (validation `be3f40af-efd8-4e78-a9ca-55220a71d037`)
+  - `e1` (source_child): Staff, and the leader for their own group's seekers, can edit a note after it's posted. Every edit keeps a record: who edited it, when, and the text before the change.
+  - `e2` (source_child): On each date in the profile's Attendance table, staff (and the leader, for their own group's seekers) can change it: Present, Absent, or Makeup. A reason is required before the change saves.
+  - `e3` (source_child): One Baptism column instead of three. Replace Baptism / First Communion / Confirmation with a single Baptism column: Not baptized, Baptized Christian (another church) or Baptized Catholic.
+- **process**: Staff and group leaders can edit seeker notes after posting; edits are recorded with the editor's name, date, and previous text in the profile history.
+- **process**: Staff and group leaders can correct attendance (Present, Absent, Makeup) on a seeker's profile. A reason is mandatory for every change, and all changes are logged with the editor, date, previous value, and reason.
+- **process**: The platform dashboard and small-group Excel sheet now use a single 'Baptism' column (Not baptized, Baptized Christian, Baptized Catholic, or Unknown) instead of three separate columns.
+
+- 2026-12-17T18:33:27.047Z — `clickup:1dfqjx70p76` (validation `a965c504-0955-43b9-9f72-d4d821f43c07`)
+  - `e1` (source_body): Privacy. This file has phones, birth dates and marriage details. Share it only with Luis. Don't put it in the small groups Drive folder, because anyone with that link can open them.
+  - `e2` (source_child): I kept it out of the small groups folder because it has phones, birth dates and marriage details, and anyone with that folder's link could have seen them.
+- **process**: For sensitive sacramental data (marriage cases, birth dates, phones), staff maintain an offline Excel sheet ('Adult Sacraments - Marriage') as a source of truth for reporting, separate from the platform dashboard to ensure privacy and data security.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`

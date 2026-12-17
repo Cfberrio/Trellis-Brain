@@ -85,6 +85,11 @@ brand_id: "cheese_to_share"
   - `e2` (source_body): Take out the "Order catering" button and keep only "Order now"... Apply it everywhere the two appear together, including the iPhone bottom bar.
 - **decision**: The CTS website layout is standardized to the DR/OEV formula: logo top-left, 'Order now' button top-right, and 5 navigation bubbles (Menu, Catering, Visit us, Our story, Contact) stuck under the header. The 'Order now' button is the single entry point for both daily menu orders and catering inquiries.
 
+- 2026-12-17T18:34:12.518Z — `clickup:1dfqjx6zcmn` (validation `da2c9b65-192f-4af4-9de1-4ea4c133d37b`)
+  - `e1` (source_body): Five bubbles at the top of every page: Menu, Catering, Visit us, Our story, Contact. One button, "Order now". It asks if you want the menu (Uber Eats, DoorDash, pickup) or catering.
+  - `e2` (source_body): Take out the "Order catering" button and keep only "Order now"... Apply it everywhere the two appear together, including the iPhone bottom bar.
+- **decision**: The CTS website layout is standardized to the DR/OEV formula: logo top-left, 'Order now' button top-right, and 5 navigation bubbles (Menu, Catering, Visit us, Our story, Contact) stuck under the header. The 'Order now' button is the single entry point for both daily menu orders and catering inquiries.
+
 ## Provenance
 
 - Source: `clickup_doc_page` `8cqnrff-11017/8cqnrff-16497`
