@@ -205,6 +205,12 @@ We help corporate teams and local hosts run smooth, professional events via a fl
   - `e1` (source_child): Los logos de DR, OEV y CTS ya están en producción, sacados del vector del kit y nítidos.
 - **fact**: The OEV logo vector redraw has been delivered and implemented on the OEV website, replacing pixelated PNGs with sharp, vectorized brand-kit assets.
 
+- 2026-12-18T18:13:50.445Z — `clickup:1dfqjx70u9f` (validation `d4da88aa-9b03-445f-891c-9512247fd408`)
+  - `e1` (source_child): Peerspace no longer sees our calendar on either account (OEV and old OGM). ... I disconnected it on both.
+  - `e2` (source_child): Approved.
+  - `e3` (source_child): Follow-up: OEV Peerspace: mark every weekly blocked hour as Unavailable on both Peerspace listings. Pull our blocked hours during the week (D&R, FCG, other recurring blocks) and push them to Unavailable on Peerspace.
+- **process**: OEV has disconnected all calendar syncs with Peerspace to protect internal calendar privacy. Availability is now managed manually on Peerspace by setting bookable hours to exclude recurring internal blocks (D&R, FCG) and manually marking one-off events as 'Unavailable'.
+
 ## Provenance
 
 - Source: `clickup` `86e3gv11u`

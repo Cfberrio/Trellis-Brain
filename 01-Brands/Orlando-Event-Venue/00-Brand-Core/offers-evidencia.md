@@ -238,6 +238,17 @@ Use: Enter the code during checkout
 - **process**: OEV has disconnected all calendar syncs (two-way Google sync) with Peerspace to prevent external visibility into the internal OEV calendar. Peerspace bookings are now handled exclusively via manual entry as External reservations in the OEV Admin system after collecting guest details.
 - **process**: To prevent double bookings on Peerspace without calendar sync, OEV uses a combination of restricted bookable hours on listings and manual 'Unavailable' blocks for specific dates.
 
+- 2026-12-18T18:12:24.620Z — `clickup:1dfqjx6yzpd` (validation `f97b5d17-f692-46b7-9756-5f53d72e55df`)
+  - `e1` (source_child): Bartender: $99/h paid by the guest, 2-hour minimum. Fee for alcohol without our bartender: $500.
+  - `e2` (source_body): Replace them with one flat-fee bar setup add-on, not hourly, added like any other add-on: 2 high-top cocktail tables, 1 tall serving table/bar, a cooler or drink tubs, and serving utensils.
+- **rule**: Outside alcohol is permitted if the client books an in-house OEV bartender at $99/hour (2-hour minimum). If a client serves alcohol without an OEV bartender, a $500 fee applies.
+- **rule**: The bar setup add-on is a flat fee (not hourly) that includes 2 high-top cocktail tables, 1 tall serving table/bar, a cooler or drink tubs, and serving utensils.
+
+- 2026-12-18T18:17:39.781Z — `clickup:1dfqjx70amn` (validation `e7226b34-9ec0-4beb-8af5-28ef493ccc74`)
+  - `e1` (source_child): Card terms stay as they are: 3% on credit cards, nothing on debit cards. Section 6.8 and Exhibit C now add the 1% ACH fee. Please also fix FCG's monthly invoice before it goes out on March 2: it should accept ACH at 1%, credit cards at 3%, and debit cards with no fee.
+  - `e2` (source_child): any extra hour is $70/hour, even if they didn't ask or notify us. We list those hours as extra charges under their lease on the dashboard and invoice them. Invoices are due in 10 days.
+- **rule**: Recurring lease agreements include a 1% ACH fee, 3% credit card fee, and no fee for debit card payments. Extra hours are charged at $70/hour, and invoices are due within 10 days.
+
 ## Provenance
 
 - Source: `clickup_chat_thread` `8cqnrff-2077/80170035503796`

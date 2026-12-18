@@ -28,6 +28,11 @@ brand_id: "cheese_to_share"
 - **fact**: The A2P 10DLC registration for Cheese To Share is confirmed as Low Volume Standard (Brand) and Low Volume Mixed (Campaign), with costs of $22.50 one-time and $1.50/month.
 - **process**: The registered phone number 407-743-6426 is configured to ring three team members simultaneously for 20 seconds, followed by a custom voicemail if unanswered.
 
+- 2026-12-18T18:13:01.953Z — `clickup:86e3xz51y` (validation `0e4ac9b2-dcfb-44ce-b783-9c7bc0a07c09`)
+  - `e1` (source_child): GHL only lets one person be the "Team Member" on a number, so I set it up as a call flow: A call comes in to 407-743-6426. Your 3 cell phones ring at the same time for 20 seconds. The first one to answer gets the call. If nobody answers, the caller hears: "Thanks for calling Cheese To Share. We can't get to the phone right now. Please leave your name, number and event date after the tone, and we'll call you back soon."
+  - `e2` (source_child): The 20 seconds is on purpose. If a phone is off, its own voicemail usually picks up after about 25 seconds and would take the call, so 20 seconds stops before that.
+- **process**: The registered phone number 407-743-6426 is configured to ring three team members (Luis Torres, Luis Eduardo Torres, Erika Portillo) simultaneously for 20 seconds, followed by a custom voicemail if unanswered.
+
 ## Provenance
 
 - Source: `clickup` `86e3xz51y`

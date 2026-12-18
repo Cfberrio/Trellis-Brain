@@ -182,6 +182,24 @@ brand_id: "st_joseph"
   - `e2` (source_child): I kept it out of the small groups folder because it has phones, birth dates and marriage details, and anyone with that folder's link could have seen them.
 - **process**: For sensitive sacramental data (marriage cases, birth dates, phones), staff maintain an offline Excel sheet ('Adult Sacraments - Marriage') as a source of truth for reporting, separate from the platform dashboard to ensure privacy and data security.
 
+- 2026-12-18T18:13:29.248Z — `clickup:1dfqjx70p76` (validation `849944d3-ff12-403f-ae94-dac35d96ef80`)
+  - `e1` (source_body): The sheet to regenerate: Adult Sacraments - Marriage.xlsx... It has no path status. It only shows the Rite, the old Ready / Flag / Not ready because columns, and no small group or leader. Latest source for path status: the live small groups sheet on Drive, 10 group tabs.
+- **process**: The 'Adult Sacraments - Marriage' sheet serves as a critical tracking tool for sacramental path status, requiring regular updates from the live small groups sheet on Drive to ensure accuracy in path status, group assignments, and leader notes.
+
+- 2026-12-18T18:14:55.260Z — `clickup:1dfqjx70ybz` (validation `5ac6fb81-7068-46a0-ad12-663b17a58962`)
+  - `e1` (source_child): At 00:14 you couldn't start a new path from the Paths page. There's now a New path button at the top of Paths. At 00:30 you said the descriptions under each page title were too long. Every page now has one short line in plain words... Go to Programming, then Rites booklets. Every booklet now starts with a Rehearsal box... Under each part of the rite there's also a box for instructions to the team... When you add a new Rite of Entrance booklet it already comes with the 14 parts of the rite in order
+- **process**: The dashboard includes a 'New path' button on the Paths page for easier initiation. Page descriptions have been simplified to single, plain-language lines without dates.
+- **process**: Rite booklets now include a 'Rehearsal' section (configurable) and team instructions in italics. New Rite of Entrance booklets automatically populate with the 14 standard parts of the rite.
+
+- 2026-12-18T18:15:22.119Z — `clickup:1dfqjx6zckv` (validation `ff7a6524-9b6d-4c1e-80a7-ff5de4f24bd9`)
+  - `e1` (source_child): Staff can now correct attendance and edit notes, and every change keeps a record. Leaders can do both too, but only for the seekers in their own group.
+  - `e2` (source_child): Every change keeps a record: who changed it, when, what it was before, what it is now, and the reason. It shows on that row... and in the profile's Edit history.
+  - `e3` (source_child): those three columns are now one Baptism column. It says Not baptized, Baptized Christian (another church), Baptized Catholic, or Unknown when the profile doesn't say.
+  - `e4` (source_child): A person stays in a group only if they have come to at least one OCIA class, have a completed OCIA form and have a date of birth on file.
+- **process**: Staff and group leaders can edit seeker notes and attendance records directly from the seeker's profile. Every change is logged with the editor's identity, timestamp, and reason, and is visible in the profile's edit history.
+- **process**: The baptism tracking in the dashboard and small-group sheets has been consolidated into a single 'Baptism' column with four categories: Not baptized, Baptized Christian (another church), Baptized Catholic, or Unknown.
+- **rule**: Seekers must have attended at least one OCIA class, have a completed OCIA form, and have a date of birth on file to be assigned to a small group.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`

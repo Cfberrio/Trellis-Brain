@@ -106,6 +106,10 @@ brand_id: "discipline_rift"
   - `e1` (source_body): Registration is open for Independence Elementary, Early Spring... Volleyball, Tuesdays 3:15–4:15 PM, Jan 26 – Mar 2, $129, 20 spots.
 - **fact**: Independence Elementary is confirmed as an active location for the Early Spring season (Volleyball, Tuesdays 3:15–4:15 PM, Jan 26 – Mar 2) at the standard $129 price point.
 
+- 2026-12-18T18:18:07.722Z — `clickup_chat_thread:8cqnrff-9037/80170061871276` (validation `771bf61e-93c2-4663-80e5-683d9030de48`)
+  - `e1` (source_body): Soccer skills are live ⚽ Yassine wrote them in the TIER STRUCTURE doc and I loaded all 24 (6 tiers × 4 skills) into the app. Soccer now works exactly like volleyball, tennis, pickleball and flag football
+- **fact**: Soccer skills are now live in the app with a 24-skill structure (6 tiers x 4 skills), following the same operational model as volleyball, tennis, pickleball, and flag football.
+
 ## Provenance
 
 - Source: `clickup` `86e3fen3x`

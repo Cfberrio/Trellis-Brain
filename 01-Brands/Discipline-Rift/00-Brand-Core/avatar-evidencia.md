@@ -332,6 +332,10 @@ brand_id: "discipline_rift"
   - `e1` (source_child): Observación de prácticas por padres: acceso prohibido a la escuela; se permitió mirar desde la cerca cumpliendo requisitos del distrito, manteniendo la práctica como “cerrada” en la cancha.
 - **rule**: Parent observation of practices is restricted: parents are not permitted on the court or school grounds during practice, but may observe from the fence line if they comply with district requirements.
 
+- 2026-12-18T18:14:18.178Z — `clickup:1dfqjx70y1y` (validation `7f082e05-161e-4b60-aa57-52c6abdfb6db`)
+  - `e1` (source_child): No messages went to families, as parents don't need a notice for a coach swap. If one is ever needed, only Cris sends it.
+- **fact**: Coach swaps are handled internally by DR without notifying families, ensuring no front-office or parent-facing friction.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3m7j`
