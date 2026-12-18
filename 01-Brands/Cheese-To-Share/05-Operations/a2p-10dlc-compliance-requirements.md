@@ -22,6 +22,12 @@ brand_id: "cheese_to_share"
   - `e1` (source_child): GHL confirmed in writing today that our campaign costs $1.50 a month. The total is what you already approved: $22.50 one time + $1.50 a month.
 - **rule**: A2P 10DLC registration for Cheese To Share is categorized as Low Volume Standard (Brand) and Low Volume Mixed (Campaign), with costs of $22.50 one-time and $1.50/month respectively.
 
+- 2026-12-18T02:27:40.653Z — `clickup:86e3xz51y` (validation `8467640b-6d3f-49e0-9278-4da4f43f7c89`)
+  - `e1` (source_child): GHL confirmed in writing today that our campaign costs $1.50 a month. The total is what you already approved: $22.50 one time + $1.50 a month.
+  - `e2` (source_child): A call comes in to 407-743-6426. Your 3 cell phones ring at the same time for 20 seconds. The first one to answer gets the call. If nobody answers, the caller hears: 'Thanks for calling Cheese To Share...'
+- **fact**: The A2P 10DLC registration for Cheese To Share is confirmed as Low Volume Standard (Brand) and Low Volume Mixed (Campaign), with costs of $22.50 one-time and $1.50/month.
+- **process**: The registered phone number 407-743-6426 is configured to ring three team members simultaneously for 20 seconds, followed by a custom voicemail if unanswered.
+
 ## Provenance
 
 - Source: `clickup` `86e3xz51y`

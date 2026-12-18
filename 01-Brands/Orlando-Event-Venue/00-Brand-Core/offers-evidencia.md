@@ -228,6 +228,16 @@ Use: Enter the code during checkout
   - `e1` (source_body): Price set by Luis on Dec 16: $75 per hour. This is the final rate, with no extra 25% off. It replaces the "$140/hr plus a 25% discount" we wrote in the chat. The $99 cleaning fee from the chat stays the same. ... Enter the prices by hand. The website rates are $139/hr and a $199 cleaning fee.
 - **fact**: Custom pricing for returning clients is determined by management and applied manually in the booking system, bypassing standard website rates.
 
+- 2026-12-18T02:26:50.277Z — `clickup:1dfqjx70rt5` (validation `c36e0486-d8a9-4dda-9115-80fd27c9fa3b`)
+  - `e1` (source_child): LED Package 5 to 9 PM, 4 h x $99 = $396 + 3.75% card fee $14.85 = $410.85.
+- **fact**: The LED package is priced at $99 per hour, subject to a 3.75% card processing fee.
+
+- 2026-12-18T02:29:39.706Z — `clickup:1dfqjx70u9f` (validation `56ee7241-228d-4b2b-9247-d12f63debef4`)
+  - `e1` (source_body): Remove the calendar connection between OEV and Peerspace. We already handle Peerspace bookings manually as External reservations... This connection also allows Peerspace to figure out what's going on in our internal calendar, and I don't want them to see this.
+  - `e2` (source_child): Peerspace no longer sees our calendar on either account... I disconnected it on both... How busy times are blocked now: both methods. Bookable hours on the OEV listings... 13 manual blocks titled "Unavailable" for every one-off event
+- **process**: OEV has disconnected all calendar syncs (two-way Google sync) with Peerspace to prevent external visibility into the internal OEV calendar. Peerspace bookings are now handled exclusively via manual entry as External reservations in the OEV Admin system after collecting guest details.
+- **process**: To prevent double bookings on Peerspace without calendar sync, OEV uses a combination of restricted bookable hours on listings and manual 'Unavailable' blocks for specific dates.
+
 ## Provenance
 
 - Source: `clickup_chat_thread` `8cqnrff-2077/80170035503796`
