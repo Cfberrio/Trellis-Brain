@@ -14,6 +14,10 @@ brand_id: "trellis_core"
 - 2026-12-16T21:49:33.850Z — `clickup:1dfqjx6yfef`
   - `e1` (source_body): Cris owns the reasoning in every update he posts. Claude is a tool he directs, not the one deciding what to ask Luis or what the plan is. Luis needs to see Cris's judgment in the work. Read every Claude draft before posting. If Claude asks Luis something you already know, delete it.
 
+- 2026-12-18T02:26:01.216Z — `clickup:1dfqjx6yfef` (validation `cc2ec8a9-c1da-4f88-8daf-2f889c342b48`)
+  - `e1` (source_body): Cris owns the reasoning in every update he posts. Claude is a tool he directs, not the one deciding what to ask Luis or what the plan is. Luis needs to see Cris's judgment in the work. Read every Claude draft before posting. If Claude asks Luis something you already know, delete it.
+- **rule**: The human operator must drive all reasoning and decisions. AI-generated questions that the human can answer independently must be removed before submission. The operator must verify all AI-generated recommendations and claims before presenting them to stakeholders.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6yfef`

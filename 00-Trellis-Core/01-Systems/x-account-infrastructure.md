@@ -18,6 +18,12 @@ brand_id: "trellis_core"
   - `e4` (source_child): Screenshot 2026-12-15 at 11.43.12 AM.png
   - `e5` (source_body): Use is research, not posting.
 
+- 2026-12-18T02:26:27.018Z — `clickup:1dfqjx6yp46` (validation `5dec2e53-f2df-49fa-b453-6486b74a4699`)
+  - `e1` (source_child): Ya conecte x, a composio
+  - `e2` (source_child): Screenshot 2026-12-15 at 11.43.12 AM.png
+  - `e3` (source_child): Approved.
+- **fact**: The Trellis-Core X account is successfully connected to Composio and Grok Premium+.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6yp46`
