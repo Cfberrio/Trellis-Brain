@@ -211,6 +211,12 @@ We help corporate teams and local hosts run smooth, professional events via a fl
   - `e3` (source_child): Follow-up: OEV Peerspace: mark every weekly blocked hour as Unavailable on both Peerspace listings. Pull our blocked hours during the week (D&R, FCG, other recurring blocks) and push them to Unavailable on Peerspace.
 - **process**: OEV has disconnected all calendar syncs with Peerspace to protect internal calendar privacy. Availability is now managed manually on Peerspace by setting bookable hours to exclude recurring internal blocks (D&R, FCG) and manually marking one-off events as 'Unavailable'.
 
+- 2026-12-19T02:18:18.390Z — `clickup:1dfqjx70y4d` (validation `a2991a21-84a5-427c-98b6-d13eda2bbecf`)
+  - `e1` (source_body): Pull every recurring hour we block during the week and set it as Unavailable on both OEV Peerspace listings. That way nobody can book (Instant Book is still on) a time that belongs to D&R, FCG or another recurring block.
+  - `e2` (source_child): Add Global Ministries to the blocks: Wednesdays 8:00 AM–5:00 PM and Sundays 12:00 PM–6:00 PM.
+  - `e3` (source_child): SOP: "Keep Peerspace in sync by hand" is in the vault, in Peerspace-Booking-Sequence. Any new or moved booking gets updated on Peerspace the same day.
+- **process**: To maintain Peerspace availability, all recurring internal blocks (e.g., D&R, FCG, Global Ministries) must be manually set as 'Unavailable' on both OEV Peerspace listings. Google Calendar sync is permanently disabled to prevent automated conflicts. Any new or moved booking must be updated on Peerspace the same day.
+
 ## Provenance
 
 - Source: `clickup` `86e3gv11u`

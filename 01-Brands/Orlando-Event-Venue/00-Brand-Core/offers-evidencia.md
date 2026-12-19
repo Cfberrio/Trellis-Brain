@@ -249,6 +249,11 @@ Use: Enter the code during checkout
   - `e2` (source_child): any extra hour is $70/hour, even if they didn't ask or notify us. We list those hours as extra charges under their lease on the dashboard and invoice them. Invoices are due in 10 days.
 - **rule**: Recurring lease agreements include a 1% ACH fee, 3% credit card fee, and no fee for debit card payments. Extra hours are charged at $70/hour, and invoices are due within 10 days.
 
+- 2026-12-19T02:20:32.810Z — `clickup:1dfqjx70y2r` (validation `c062d38c-034c-4001-9fa3-ee9c2a277587`)
+  - `e1` (source_body): We require notice for any holiday hours, any special hours, thirty days in advance. ... Build a simple way for each licensee to submit holiday and special hours from the OEV dashboard.
+  - `e2` (source_child): The 30-day rule is written on the page. If they send something with less than 30 days' notice, it still goes through, but it is marked "Short notice" so you can decide.
+- **process**: Licensees must provide 30 days' notice for any holiday or special hours via the OEV dashboard request link. Late requests are flagged for management approval. Approved closures allow the venue to rebook the slot.
+
 ## Provenance
 
 - Source: `clickup_chat_thread` `8cqnrff-2077/80170035503796`

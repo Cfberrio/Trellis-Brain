@@ -110,6 +110,12 @@ brand_id: "discipline_rift"
   - `e1` (source_body): Soccer skills are live ⚽ Yassine wrote them in the TIER STRUCTURE doc and I loaded all 24 (6 tiers × 4 skills) into the app. Soccer now works exactly like volleyball, tennis, pickleball and flag football
 - **fact**: Soccer skills are now live in the app with a 24-skill structure (6 tiers x 4 skills), following the same operational model as volleyball, tennis, pickleball, and flag football.
 
+- 2026-12-19T02:19:08.998Z — `clickup:1dfqjx6yp47` (validation `1912d1e2-66e2-494b-9b39-e0396a7dd180`)
+  - `e1` (source_body): Before removing, check whether anyone is enrolled or paid in the 3 teams. If yes, stop and post names + amounts. Don't refund or cancel without Luis. Remove from registration, keep history. Deactivate/hide so past data and payments stay.
+  - `e2` (source_child): Two of the removed teams already had paid families, so I hid them from new signups and left those kids, payments and calendar invites as they are.
+  - `e3` (source_child): Don't refund or cancel any invites until then.
+- **decision**: When removing a team from the registration site, existing enrollments and payments must be preserved (do not refund or cancel without explicit authorization). The team should be hidden from new signups rather than deleted to maintain historical data and existing calendar/email workflows for current participants.
+
 ## Provenance
 
 - Source: `clickup` `86e3fen3x`

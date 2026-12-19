@@ -14,6 +14,10 @@ brand_id: "discipline_rift"
 - 2026-12-18T18:15:40.939Z — `clickup:1dfqjx70y1d`
   - `e1` (source_child): Done and live on disciplinerift.com: every DR login and dashboard now uses the Coach layout and the name "DR <Role> Dashboard".
 
+- 2026-12-19T02:21:06.048Z — `clickup:1dfqjx70y1d` (validation `b803fb20-c871-4fa8-9648-1f2296228a21`)
+  - `e1` (source_child): Done and live on disciplinerift.com: every DR login and dashboard now uses the Coach layout and the name "DR <Role> Dashboard". The phone apps get it in the store build Cris is preparing now.
+- **rule**: All DR dashboards and login routes must use a unified 'DR <Role> Dashboard' layout: blue gradient background, white card, centered DR logo, and consistent header/nav/button styles. Browser tab titles must match the on-screen title (e.g., 'DR Coach Dashboard | Discipline Rift').
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx70y1d`
