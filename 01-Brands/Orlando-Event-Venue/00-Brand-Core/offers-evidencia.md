@@ -254,6 +254,16 @@ Use: Enter the code during checkout
   - `e2` (source_child): The 30-day rule is written on the page. If they send something with less than 30 days' notice, it still goes through, but it is marked "Short notice" so you can decide.
 - **process**: Licensees must provide 30 days' notice for any holiday or special hours via the OEV dashboard request link. Late requests are flagged for management approval. Approved closures allow the venue to rebook the slot.
 
+- 2026-12-19T17:44:03.151Z — `clickup:1dfqjx70amn` (validation `2b3c74fb-a860-49b6-b503-3fa069e0b39b`)
+  - `e1` (source_child): Fees: agreed. Card terms stay as they are: 3% on credit cards, nothing on debit cards. Section 6.8 and Exhibit C now add the 1% ACH fee. Please also fix FCG's monthly invoice before it goes out on March 2: it should accept ACH at 1%, credit cards at 3%, and debit cards with no fee.
+  - `e2` (source_child): The only change is the new section 4.7, Holiday and Special Hours: 30 days' notice, we can rebook the hours they release, and released hours don't lower the fee or create a credit.
+- **rule**: Recurring lease agreements include a 1% ACH fee, 3% credit card fee, and no fee for debit cards. Extra hours are charged at $70/hour, and invoices are due in 10 days.
+- **rule**: Recurring leases include a holiday and special hours clause requiring 30 days' notice for released hours, which do not lower the fee or create a credit.
+
+- 2026-12-19T17:44:44.554Z — `clickup:1dfqjx70map` (validation `4fee3a67-b4ca-4b54-b32f-44ac682565db`)
+  - `e1` (source_body): Price set by Luis on Dec 16: $75 per hour. This is the final rate, with no extra 25% off. It replaces the "$140/hr plus a 25% discount" we wrote in the chat. The $99 cleaning fee from the chat stays the same.
+- **fact**: For repeat clients, OEV may apply custom hourly rates (e.g., $75/hr) and standard cleaning fees ($99) as a direct booking arrangement, bypassing standard website pricing.
+
 ## Provenance
 
 - Source: `clickup_chat_thread` `8cqnrff-2077/80170035503796`

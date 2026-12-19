@@ -336,6 +336,11 @@ brand_id: "discipline_rift"
   - `e1` (source_child): No messages went to families, as parents don't need a notice for a coach swap. If one is ever needed, only Cris sends it.
 - **fact**: Coach swaps are handled internally by DR without notifying families, ensuring no front-office or parent-facing friction.
 
+- 2026-12-19T17:43:30.961Z — `clickup:1dfqjx70y1y` (validation `9adadc8d-271e-4efe-a376-0bcc1686ada6`)
+  - `e1` (source_child): Today's Sculptor Dev volleyball practice (Fri Dec 18, 2:15–3:15) now shows Ilaria Vouriotis as head coach. The dashboard (Today → Today's practices, Sessions) and the coach app both read it from the same place. ... Payroll: today counts as Ilaria's head-coach session, not Agostina's.
+- **fact**: Discipline Rift manages temporary coach substitutions for specific sessions by updating the dashboard and coach app to ensure the substitute has access to the roster and session tools, while maintaining the regular coach for all other dates.
+- **fact**: Payroll for a substituted session is attributed to the substitute head coach, not the regular coach.
+
 ## Provenance
 
 - Source: `clickup` `86e3g3m7j`

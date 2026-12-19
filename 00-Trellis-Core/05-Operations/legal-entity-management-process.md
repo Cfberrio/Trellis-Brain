@@ -40,6 +40,12 @@ brand_id: "trellis_core"
 - **fact**: Trellis operates as TRELLIS GROUP SAS (Colombia), registered 10/21/2025 (matrícula 925.920). US entity incorporation is pending for the next fiscal year.
 - **fact**: The DISCIPLINE RIFT DBA (G25000091824) is owned by Torres Rivero LLC and is active through 12/31/2030.
 
+- 2026-12-19T17:43:06.098Z — `clickup:1dfqjx6yaj5` (validation `4f6f0252-bb76-4631-bb4a-52928599bf39`)
+  - `e1` (source_child): We own the DISCIPLINE RIFT DBA (G25000091824, under Torres Rivero, through 12/31/2030).
+  - `e2` (source_child): Trellis is listed as TRELLIS GROUP SAS, the Colombian company, using the Cámara de Comercio certificate and the incorporation papers from the folder you sent (matrícula 925.920, registered 10/21/2025).
+- **fact**: The DISCIPLINE RIFT DBA (G25000091824) is owned by Torres Rivero LLC and is active through 12/31/2030.
+- **fact**: Trellis operates as TRELLIS GROUP SAS (Colombia), registered 10/21/2025 (matrícula 925.920). US entity incorporation is pending for the next fiscal year.
+
 ## Provenance
 
 - Source: `clickup` `1dfqjx6yaj5`

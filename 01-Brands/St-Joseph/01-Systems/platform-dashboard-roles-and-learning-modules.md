@@ -200,6 +200,14 @@ brand_id: "st_joseph"
 - **process**: The baptism tracking in the dashboard and small-group sheets has been consolidated into a single 'Baptism' column with four categories: Not baptized, Baptized Christian (another church), Baptized Catholic, or Unknown.
 - **rule**: Seekers must have attended at least one OCIA class, have a completed OCIA form, and have a date of birth on file to be assigned to a small group.
 
+- 2026-12-19T17:42:25.860Z — `clickup:1dfqjx6zckv` (validation `3ac586a2-d630-4dfd-a2de-d3c6d4663459`)
+  - `e1` (source_child): Staff can now correct attendance and edit notes, and every change keeps a record. Leaders can do both too, but only for the seekers in their own group.
+  - `e2` (source_child): Every change keeps a record: who changed it, when, what it was before, what it is now, and the reason.
+  - `e3` (source_child): those three columns are now one Baptism column. It says Not baptized, Baptized Christian (another church), Baptized Catholic, or Unknown when the profile doesn't say.
+  - `e4` (source_child): On the profile, next to Small group, an option to assign, change or remove the group. The leader comes with the group.
+- **process**: Staff and authorized leaders can edit seeker notes and attendance records directly from the seeker's profile, with all changes logged in the edit history including the editor, timestamp, and reason.
+- **process**: The administrative dashboard includes a consolidated Baptism column (Not baptized, Baptized Christian, Baptized Catholic, Unknown) and allows staff to assign, change, or remove a seeker's small group directly from their profile, provided the seeker is attending and has a date of birth on file.
+
 ## Provenance
 
 - Source: `clickup` `86e3k18rn`
